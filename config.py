@@ -28,6 +28,7 @@ BATCH_SIZE = 50  # symbols per /time_series request (kept <= credits per minute)
 EXCLUDE_SYMBOLS = {
     "CDEV": "renamed Permian Resources, trades as PR",
     "OAS": "merged into Chord Energy, trades as CHRD",
+    "FLT": "FleetCor renamed Corpay, trades as CPAY",
 }
 
 # --- Trend Template --------------------------------------------------------
