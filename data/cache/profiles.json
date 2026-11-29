@@ -359,6 +359,12 @@
 "name": "BillionToOne Inc. Class A Common Stock",
 "sector": "Healthcare"
 },
+"BLMN": {
+"fetched": "2026-11-29",
+"industry": "Restaurants",
+"name": "Bloomin' Brands, Inc.",
+"sector": "Consumer Cyclical"
+},
 "BNS": {
 "fetched": "2026-10-19",
 "industry": "Banks - Diversified",
@@ -454,6 +460,12 @@
 "industry": "Banks - Regional",
 "name": "Central Bancompany, Inc.",
 "sector": "Financial Services"
+},
+"CBLL": {
+"fetched": "2026-11-29",
+"industry": "Medical Devices",
+"name": "Ceribell Inc.",
+"sector": "Healthcare"
 },
 "CBRL": {
 "fetched": "2026-10-19",
@@ -2297,6 +2309,12 @@
 "name": "Range Resources Corporation",
 "sector": "Energy"
 },
+"RSKD": {
+"fetched": "2026-11-29",
+"industry": "Software - Application",
+"name": "Riskified Ltd. Class A Ordinary Shares",
+"sector": "Technology"
+},
 "RVTY": {
 "fetched": "2026-10-19",
 "industry": "Diagnostics & Research",
@@ -2374,6 +2392,12 @@
 "industry": "Furnishings, Fixtures & Appliances",
 "name": "Somnigroup International Inc.",
 "sector": "Consumer Cyclical"
+},
+"SGMT": {
+"fetched": "2026-11-29",
+"industry": "Biotechnology",
+"name": "Sagimet Biosciences Inc. Series A Common Stock",
+"sector": "Healthcare"
 },
 "SGRY": {
 "fetched": "2026-11-07",

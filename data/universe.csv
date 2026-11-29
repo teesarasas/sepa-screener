@@ -6,7 +6,9 @@ AAOI,Applied Optoelectronics Inc.,NASDAQ
 AAON,"AAON, Inc.",NASDAQ
 AAP,Advance Auto Parts Inc.,NYSE
 AAPL,Apple Inc.,NASDAQ
+AAUC,Allied Gold Corporation,NYSE
 ABBV,AbbVie Inc.,NYSE
+ABCL,AbCellera Biologics Inc.,NASDAQ
 ABNB,Airbnb Inc. Class A Common Stock,NASDAQ
 ABT,Abbott Laboratories,NYSE
 ACAD,Acadia Pharmaceuticals Inc.,NASDAQ
@@ -20,6 +22,7 @@ ACN,Accenture plc,NYSE
 ADBE,Adobe Inc.,NASDAQ
 ADEA,Adeia Inc.,NASDAQ
 ADI,"Analog Devices, Inc.",NASDAQ
+ADIG,ADI Global Distribution Inc.,NYSE
 ADM,Archer-Daniels-Midland Company,NYSE
 ADMA,"ADMA Biologics, Inc.",NASDAQ
 ADNT,Adient plc,NYSE
@@ -27,6 +30,7 @@ ADP,Automatic Data Processing Inc.,NASDAQ
 ADPT,Adaptive Biotechnologies Corporation Common Stock,NASDAQ
 ADSK,Autodesk Inc.,NASDAQ
 AEE,Ameren Corporation,NYSE
+AEHL,Antelope Enterprise Holdings Limited Class A Ordinary Shares,NASDAQ
 AEHR,"Aehr Test Systems, Inc.",NASDAQ
 AEIS,Advanced Energy Industries Inc.,NASDAQ
 AEM,Agnico Eagle Mines Limited,NYSE
@@ -40,6 +44,7 @@ AG,First Majestic Silver Corp.,NYSE
 AGCO,AGCO Corporation,NYSE
 AGI,Alamos Gold Inc. Class A Common Shares,NYSE
 AGIO,"Agios Pharmaceuticals, Inc.",NASDAQ
+AI,"C3.ai, Inc. Class A Common Stock",NYSE
 AIG,"American International Group, Inc.",NYSE
 AIP,Arteris Inc.,NASDAQ
 AIR,AAR Corp.,NYSE
@@ -52,6 +57,7 @@ ALGM,"Allegro MicroSystems, Inc.",NASDAQ
 ALGN,Align Technology Inc.,NASDAQ
 ALGT,Allegiant Travel Company,NASDAQ
 ALH,Alliance Laundry Holdings Inc.,NYSE
+ALIT,Alight Inc. Class A Common Stock,NYSE
 ALK,Alaska Air Group Inc.,NYSE
 ALKS,Alkermes plc,NASDAQ
 ALKT,Alkami Technology Inc.,NASDAQ
@@ -60,7 +66,6 @@ ALLE,Allegion plc,NYSE
 ALLY,Ally Financial Inc.,NYSE
 ALMR,Alamar Biosciences Inc.,NASDAQ
 ALNY,"Alnylam Pharmaceuticals, Inc.",NASDAQ
-ALRM,Alarm.com Holdings Inc.,NASDAQ
 ALSN,"Allison Transmission Holdings, Inc.",NYSE
 ALV,Autoliv Inc.,NYSE
 AM,Antero Midstream Corporation Common Stock,NYSE
@@ -88,6 +93,7 @@ ANET,Arista Networks Inc.,NYSE
 ANF,Abercrombie & Fitch Co. Class A Common Stock,NYSE
 ANGO,AngioDynamics Inc.,NASDAQ
 ANRO,Alto Neuroscience Inc.,NYSE
+ANSS,"Ansys, Inc.",NASDAQ
 AON,Aon plc Class A,NYSE
 AORT,Artivion Inc.,NYSE
 AOS,A. O. Smith Corporation,NYSE
@@ -122,7 +128,7 @@ ASC,Ardmore Shipping Corporation,NYSE
 ASGN,Everforth Inc.,NYSE
 ASH,Ashland Inc.,NYSE
 ASND,Ascendis Pharma A/S,NASDAQ
-ASO,"Academy Sports and Outdoors, Inc.",NASDAQ
+ASO,"Academy Sports & Outdoors, Inc.",NASDAQ
 ASST,"Strive, Inc. Class A Common Stock",NASDAQ
 ASTS,AST SpaceMobile Inc.,NASDAQ
 ATEN,"A10 Networks, Inc.",NYSE
@@ -149,6 +155,7 @@ AVT,Avnet Inc.,NASDAQ
 AVTE,Jade Biosciences Inc.,NASDAQ
 AVTR,"Avantor, Inc.",NYSE
 AVY,Avery Dennison Corporation,NYSE
+AWI,Armstrong World Industries Inc.,NYSE
 AWK,"American Water Works Company, Inc.",NYSE
 AXGN,"Axogen, Inc.",NASDAQ
 AXON,"Axon Enterprise, Inc.",NASDAQ
@@ -193,7 +200,7 @@ BHF,Brighthouse Financial Inc.,NASDAQ
 BHVN,Biohaven Ltd.,NYSE
 BIIB,Biogen Inc.,NASDAQ
 BILL,"BILL Holdings, Inc.",NYSE
-BIPC,Brookfield Infrastructure Corporation Class A Shares,NYSE
+BIPC,Brookfield Infrastructure Corporation,NYSE
 BIRK,Birkenstock Holding plc,NYSE
 BJ,"BJ's Wholesale Club Holdings, Inc.",NYSE
 BK,The Bank of New York Mellon Corporation,NYSE
@@ -209,6 +216,7 @@ BLCO,Bausch + Lomb Corporation,NYSE
 BLDR,Builders FirstSource Inc.,NYSE
 BLK,"BlackRock, Inc.",NYSE
 BLLN,BillionToOne Inc. Class A Common Stock,NASDAQ
+BLMN,"Bloomin' Brands, Inc.",NASDAQ
 BLSH,Bullish Inc.,NYSE
 BMNR,"BitMine Immersion Technologies, Inc.",NYSE
 BMO,Bank of Montreal,NYSE
@@ -236,6 +244,7 @@ BTSG,"BrightSpring Health Services, Inc.",NASDAQ
 BTU,Peabody Energy Corporation,NYSE
 BURL,Burlington Stores Inc.,NYSE
 BUSE,First Busey Corporation,NASDAQ
+BVS,Bioventus Inc.,NASDAQ
 BWA,BorgWarner Inc.,NYSE
 BWXT,"BWX Technologies, Inc.",NYSE
 BX,Blackstone Inc.,NYSE
@@ -254,16 +263,15 @@ CARG,CarGurus Inc. Class A Common Stock,NASDAQ
 CARR,Carrier Global Corp.,NYSE
 CARS,Cars.com Inc.,NYSE
 CART,Maplebear Inc. Common Stock,NASDAQ
-CASY,"Casey's General Stores, Inc.",NASDAQ
 CAT,Caterpillar Inc.,NYSE
 CAVA,"Cava Group, Inc.",NYSE
 CB,Chubb Limited,NYSE
 CBC,"Central Bancompany, Inc.",NASDAQ
+CBLL,Ceribell Inc.,NASDAQ
 CBRE,CBRE Group Inc. Class A Common Stock,NYSE
 CBRL,"Cracker Barrel Old Country Store, Inc.",NASDAQ
 CBRS,Cerebras Systems Inc. Class A Common Stock,NASDAQ
 CBSH,Commerce Bancshares Inc.,NASDAQ
-CBZ,"CBIZ, Inc.",NYSE
 CC,The Chemours Company,NYSE
 CCEP,Coca-Cola Europacific Partners PLC,NASDAQ
 CCJ,Cameco Corporation,NYSE
@@ -273,7 +281,6 @@ CCXI,ChemoCentryx Inc,NASDAQ
 CDE,Coeur Mining Inc.,NYSE
 CDNA,"CareDx, Inc.",NASDAQ
 CDNS,"Cadence Design Systems, Inc.",NASDAQ
-CDRE,"Cadre Holdings, Inc.",NYSE
 CDW,CDW Corporation,NASDAQ
 CE,Celanese Corp. Common Stock,NYSE
 CECE,CECO Environmental Corp.,NASDAQ
@@ -288,11 +295,11 @@ CFG,Citizens Financial Group Inc.,NYSE
 CFX,Enovis Corporation,NYSE
 CG,The Carlyle Group Inc.,NASDAQ
 CGAU,Centerra Gold Inc.,NYSE
+CGEM,Cullinan Therapeutics Inc.,NASDAQ
 CGNX,Cognex Corporation,NASDAQ
 CGON,CG Oncology Inc.,NASDAQ
 CHD,"Church & Dwight Co., Inc.",NYSE
 CHDN,Churchill Downs Incorporated,NASDAQ
-CHEF,"The Chefs' Warehouse, Inc.",NASDAQ
 CHH,"Choice Hotels International, Inc.",NYSE
 CHKP,Check Point Software Technologies Ltd.,NASDAQ
 CHRD,Chord Energy Corporation,NASDAQ
@@ -312,6 +319,7 @@ CLH,"Clean Harbors, Inc.",NYSE
 CLMT,"Calumet, Inc.",NASDAQ
 CLS,Celestica Inc.,NYSE
 CLX,The Clorox Company,NYSE
+CLYM,Climb Bio Inc.,NASDAQ
 CM,Canadian Imperial Bank of Commerce,NYSE
 CMBT,Cmb.Tech NV,NYSE
 CMC,Commercial Metals Company,NYSE
@@ -321,7 +329,6 @@ CMG,"Chipotle Mexican Grill, Inc.",NYSE
 CMI,Cummins Inc.,NYSE
 CMPO,"GPGI, Inc. Class A Common Stock",NASDAQ
 CMS,CMS Energy Corporation Common Stock,NYSE
-CNA,CNA Financial Corporation Common Stock,NYSE
 CNC,Centene Corp.,NYSE
 CNH,CNH Industrial N.V.,NYSE
 CNI,Canadian National Railway Co.,NYSE
@@ -346,6 +353,7 @@ COKE,Coca-Cola Consolidated Inc.,NASDAQ
 COLB,"Columbia Banking System, Inc.",NASDAQ
 COLL,"Collegium Pharmaceutical, Inc.",NASDAQ
 COLM,Columbia Sportswear Company,NASDAQ
+COMP,Compass Inc. Class A Common Stock,NYSE
 CON,"Concentra Group Holdings Parent, Inc.",NYSE
 COO,"The Cooper Companies, Inc.",NASDAQ
 COP,ConocoPhillips,NYSE
@@ -354,6 +362,7 @@ CORT,Corcept Therapeutics Inc.,NASDAQ
 CORZ,"Core Scientific, Inc.",NASDAQ
 COST,Costco Wholesale Corp,NASDAQ
 CP,Canadian Pacific Kansas City Ltd.,NYSE
+CPAY,Corpay Inc.,NYSE
 CPB,The Campbell's Company Common Stock,NASDAQ
 CPNG,"Coupang, Inc. Class A Common Stock",NYSE
 CPRI,Capri Holdings Limited,NYSE
@@ -374,13 +383,13 @@ CRSP,CRISPR Therapeutics AG,NASDAQ
 CRSR,"Corsair Gaming, Inc.",NASDAQ
 CRTO,Criteo S.A.,NASDAQ
 CRUS,Cirrus Logic Inc.,NASDAQ
+CRVS,Corvus Pharmaceuticals Inc.,NASDAQ
 CRWD,"CrowdStrike Holdings, Inc.",NASDAQ
 CRWV,CoreWeave Inc. Class A Common Stock,NASDAQ
 CSCO,"Cisco Systems, Inc.",NASDAQ
 CSGP,"CoStar Group, Inc.",NASDAQ
 CSQR,Csquare Inc.,NYSE
 CSTM,Constellium SE Class A Ordinary Shares,NYSE
-CSWC,Capital Southwest Corporation,NASDAQ
 CSX,CSX Corporation,NASDAQ
 CTAS,Cintas Corporation,NASDAQ
 CTRI,"Centuri Holdings, Inc.",NYSE
@@ -415,6 +424,7 @@ DE,Deere & Company,NYSE
 DEC,Diversified Energy Company,NYSE
 DECK,Deckers Outdoor Corporation,NYSE
 DELL,Dell Technologies Inc. Class C Common Stock,NYSE
+DFH,Dream Finders Homes Inc Class A Common Stock,NYSE
 DFTX,Definium Therapeutics Inc.,NASDAQ
 DG,Dollar General Corp.,NYSE
 DGX,Quest Diagnostics Incorporated,NYSE
@@ -449,8 +459,6 @@ DRQ,"Innovex International, Inc.",NYSE
 DRS,Leonardo DRS Inc.,NASDAQ
 DRTS,Alpha Tau Medical Ltd.,NASDAQ
 DRVN,Driven Brands Holdings Inc.,NASDAQ
-DSGX,The Descartes Systems Group Inc.,NASDAQ
-DSP,Viant Technology Inc. Class A Common Stock,NASDAQ
 DT,Dynatrace Inc.,NYSE
 DTE,DTE Energy Company,NYSE
 DTM,"DT Midstream, Inc.",NYSE
@@ -470,9 +478,9 @@ ECG,"Everus Construction Group, Inc.",NYSE
 ECHO,EchoStar Corp. Class A Common Stock,NASDAQ
 ECL,Ecolab Inc.,NYSE
 ECO,Okeanis Eco Tankers Corp.,NYSE
+ECVT,Ecovyst Inc.,NYSE
 ED,Consolidated Edison Inc.,NYSE
 EEFT,Euronet Worldwide Inc.,NASDAQ
-EFOR,Everforth Inc.,NYSE
 EFX,Equifax Inc.,NYSE
 EFXT,Enerflex Ltd.,NYSE
 EGO,Eldorado Gold Corporation,NYSE
@@ -534,9 +542,9 @@ FAF,First American Financial Corporation,NYSE
 FANG,Diamondback Energy Inc.,NASDAQ
 FAST,Fastenal Co.,NASDAQ
 FBIN,"Fortune Brands Innovations, Inc.",NYSE
-FBK,FB Financial Corporation,NYSE
 FBP,First BanCorp.,NYSE
 FCF,First Commonwealth Financial Corp.,NYSE
+FCFS,"FirstCash Holdings, Inc.",NASDAQ
 FCX,Freeport-McMoRan Inc.,NYSE
 FDMT,"4D Molecular Therapeutics, Inc.",NASDAQ
 FDS,FactSet Research Systems Inc.,NYSE
@@ -559,16 +567,15 @@ FIG,Figma Inc. Class A Common Stock,NYSE
 FIGR,"Figure Technology Solutions, Inc.",NASDAQ
 FIGS,FIGS Inc. Class A Common Stock,NYSE
 FIS,"Fidelity National Information Services, Inc.",NYSE
-FISV,"Fiserv, Inc.",NASDAQ
 FITB,Fifth Third Bancorp,NASDAQ
 FIVE,"Five Below, Inc.",NASDAQ
 FIVN,Five9 Inc.,NASDAQ
 FIX,Comfort Systems USA Inc.,NYSE
 FLEX,Flex Ltd.,NASDAQ
+FLG,"Flagstar Bank, National Association",NYSE
 FLOC,Flowco Holdings Inc. Class A Common Stock,NYSE
 FLR,Fluor Corporation,NYSE
 FLS,Flowserve Corporation,NYSE
-FLT,Corpay Inc.,NYSE
 FLUT,Flutter Entertainment plc,NYSE
 FLY,Firefly Aerospace Inc.,NASDAQ
 FLYW,Flywire Corp Voting Common Stock,NASDAQ
@@ -587,6 +594,7 @@ FRO,Frontline plc Ordinary Shares,NYSE
 FROG,JFrog Ltd.,NASDAQ
 FRPT,"Freshpet, Inc.",NASDAQ
 FRSH,Freshworks Inc. Class A Common Stock,NASDAQ
+FRVO,Fervo Energy Company Class A Common Stock,NASDAQ
 FSK,FS KKR Capital Corp.,NYSE
 FSLR,First Solar Inc.,NASDAQ
 FSLY,Fastly Inc. Class A Common Stock,NYSE
@@ -613,13 +621,13 @@ GDYN,"Grid Dynamics Holdings, Inc. Class A Common Stock",NASDAQ
 GE,General Electric Company,NYSE
 GEHC,GE HealthCare Technologies Inc.,NASDAQ
 GEN,Gen Digital Inc.,NASDAQ
+GENB,"Generate Biomedicines, Inc.",NASDAQ
 GEO,"The GEO Group, Inc.",NYSE
 GEV,GE Vernova Inc.,NYSE
 GFL,GFL Environmental Inc.,NYSE
 GFS,GlobalFoundries Inc.,NASDAQ
 GGG,Graco Inc.,NYSE
 GH,"Guardant Health, Inc.",NASDAQ
-GIII,"G-III Apparel Group, Ltd.",NASDAQ
 GIL,Gildan Activewear Inc.,NYSE
 GILD,Gilead Sciences Inc.,NASDAQ
 GIS,General Mills Inc.,NYSE
@@ -634,16 +642,13 @@ GM,General Motors Co.,NYSE
 GME,GameStop Corp. Class A,NYSE
 GMED,Globus Medical Inc. Class A Common Stock,NYSE
 GMRS,GMR Solutions Inc. Class A Common Stock,NYSE
-GMTX,"Gemini Therapeutics, Inc.",NASDAQ
 GNK,Genco Shipping & Trading Ltd.,NYSE
 GNRC,Generac Holdings Inc.,NYSE
 GNTX,Gentex Corporation,NASDAQ
 GO,Grocery Outlet Holding Corp.,NASDAQ
-GOLD,Gold.com Inc.,NYSE
 GOOG,Alphabet Inc. Class C Common Stock,NASDAQ
 GOOGL,Alphabet Inc. Class A Common Stock,NASDAQ
 GPC,Genuine Parts Company,NYSE
-GPGI,"GPGI, Inc. Class A Common Stock",NYSE
 GPK,Graphic Packaging Holding Company,NYSE
 GPN,Global Payments Inc.,NYSE
 GPRE,Green Plains Inc.,NASDAQ
@@ -651,6 +656,7 @@ GRAL,"GRAIL, Inc.",NASDAQ
 GRDN,"Guardian Pharmacy Services, Inc. Class A Common Stock",NYSE
 GRMN,Garmin Ltd.,NYSE
 GRND,Grindr Inc.,NYSE
+GRPN,"Groupon, Inc.",NASDAQ
 GS,"The Goldman Sachs Group, Inc.",NYSE
 GSAT,Globalstar Inc.,NASDAQ
 GTES,Gates Industrial Corporation plc,NYSE
@@ -685,6 +691,8 @@ HIMS,"Hims & Hers Health, Inc. Class A Common Stock",NYSE
 HL,Hecla Mining Company,NYSE
 HLF,Herbalife Ltd.,NYSE
 HLI,"Houlihan Lokey, Inc.",NYSE
+HLIO,"Helios Technologies, Inc.",NYSE
+HLIT,Harmonic Inc.,NASDAQ
 HLNE,Hamilton Lane Inc. Class A,NASDAQ
 HLT,Hilton Worldwide Holdings Inc.,NYSE
 HMST,Mechanics Bancorp Class A Common Stock,NASDAQ
@@ -709,6 +717,7 @@ HSIC,"Henry Schein, Inc.",NASDAQ
 HSY,The Hershey Company Common Stock,NYSE
 HTFL,HeartFlow Inc.,NASDAQ
 HTGC,Hercules Capital Inc.,NYSE
+HTLD,"Heartland Express, Inc.",NASDAQ
 HTO,H2O America,NASDAQ
 HUBB,Hubbell Inc.,NYSE
 HUBG,Hub Group Inc.,NASDAQ
@@ -719,6 +728,7 @@ HWC,Hancock Whitney Corporation Common Stock,NASDAQ
 HWM,Howmet Aerospace Inc.,NYSE
 HXL,Hexcel Corporation,NYSE
 HYMC,Hycroft Mining Holding Corporation Class A Common Stock,NASDAQ
+HZN,Bright Horizon Energy Corporation,NYSE
 HZO,MarineMax Inc.,NYSE
 IAC,People Inc.,NASDAQ
 IAG,IAMGOLD Corporation,NYSE
@@ -821,7 +831,6 @@ KRMN,Karman Holdings Inc. Common Stock,NYSE
 KSS,Kohl's Corporation Common Stock,NYSE
 KTB,Kontoor Brands Inc.,NYSE
 KTOS,"Kratos Defense & Security Solutions, Inc.",NASDAQ
-KVUE,Kenvue Inc.,NYSE
 KVYO,Klaviyo Inc. Class A Common Stock,NYSE
 KYMR,Kymera Therapeutics Inc.,NASDAQ
 L,Loews Corp.,NYSE
@@ -830,6 +839,7 @@ LAUR,"Laureate Education, Inc.",NASDAQ
 LAZ,"Lazard, Inc.",NYSE
 LBRT,Liberty Energy Inc.,NYSE
 LBTYA,Liberty Global Ltd. Class A Common Shares,NASDAQ
+LBTYK,Liberty Global Ltd. Class C Common Shares,NASDAQ
 LC,"Happen, Inc. Common Stock",NYSE
 LCLN,Lincoln International Inc. Class A Common Stock,NYSE
 LDOS,"Leidos Holdings, Inc.",NYSE
@@ -869,8 +879,10 @@ LQDA,Liquidia Corporation,NASDAQ
 LRCX,Lam Research Corp.,NASDAQ
 LRN,Stride Inc.,NYSE
 LSCC,Lattice Semiconductor Corporation,NASDAQ
+LSPD,Lightspeed Commerce Inc.,NYSE
 LTH,"Life Time Group Holdings, Inc.",NYSE
 LULU,lululemon athletica inc.,NASDAQ
+LUNR,"Intuitive Machines, Inc. Class A Common Stock",NASDAQ
 LUV,Southwest Airlines Co.,NYSE
 LVS,Las Vegas Sands Corp.,NYSE
 LW,"Lamb Weston Holdings, Inc.",NYSE
@@ -914,6 +926,7 @@ MEOH,Methanex Corporation,NASDAQ
 MET,"MetLife, Inc.",NYSE
 META,Meta Platforms Inc. Class A Common Stock,NASDAQ
 MFC,Manulife Financial Corporation,NYSE
+MFIC,MidCap Financial Investment Corporation,NASDAQ
 MGA,Magna International Inc.,NYSE
 MGM,MGM Resorts International,NYSE
 MGNI,"Magnite, Inc.",NASDAQ
@@ -942,7 +955,6 @@ MMS,Maximus Inc.,NYSE
 MMSI,"Merit Medical Systems, Inc.",NASDAQ
 MMYT,MakeMyTrip Limited,NASDAQ
 MNDY,monday.com Ltd.,NASDAQ
-MNMD,Definium Therapeutics Inc.,NASDAQ
 MNST,Monster Beverage Corporation,NASDAQ
 MO,"Altria Group, Inc.",NYSE
 MOD,Modine Manufacturing Company,NYSE
@@ -952,10 +964,10 @@ MP,MP Materials Corp.,NYSE
 MPC,Marathon Petroleum Corp.,NYSE
 MPWR,Monolithic Power Systems Inc.,NASDAQ
 MQ,Marqeta Inc. Class A Common Stock,NASDAQ
+MRAM,"Everspin Technologies, Inc.",NASDAQ
 MRCY,Mercury Systems Inc.,NASDAQ
 MRK,"Merck & Co., Inc.",NYSE
 MRNA,Moderna Inc.,NASDAQ
-MRSH,"Marsh & McLennan Companies, Inc.",NYSE
 MRTN,"Marten Transport, Ltd.",NASDAQ
 MRVL,Marvell Technology Inc.,NASDAQ
 MRX,Marex Group plc,NASDAQ
@@ -995,6 +1007,7 @@ NEO,"NeoGenomics, Inc.",NASDAQ
 NEOG,Neogen Corp.,NASDAQ
 NESR,National Energy Services Reunited Corp.,NASDAQ
 NET,"Cloudflare, Inc. Class A Common Stock",NYSE
+NEXA,Nexa Resources S.A.,NYSE
 NFG,National Fuel Gas Company,NYSE
 NFLX,Netflix Inc.,NASDAQ
 NI,NiSource Inc.,NYSE
@@ -1003,10 +1016,12 @@ NJR,New Jersey Resources Corporation,NYSE
 NKE,"Nike, Inc. Class B Common Stock",NYSE
 NKTR,Nektar Therapeutics,NASDAQ
 NMIH,"NMI Holdings, Inc.",NASDAQ
+NMRK,Newmark Group Inc. Class A Common Stock,NASDAQ
 NOC,Northrop Grumman Corporation,NYSE
 NOG,"Northern Oil and Gas, Inc.",NYSE
 NOMD,Nomad Foods Limited,NYSE
 NOV,NOV Inc.,NYSE
+NOVT,Novanta Inc.,NASDAQ
 NOW,ServiceNow Inc.,NYSE
 NP,Neptune Insurance Holdings Inc. Class A Common Stock,NYSE
 NRG,"NRG Energy, Inc.",NYSE
@@ -1062,7 +1077,6 @@ ONB,Old National Bancorp,NASDAQ
 ONON,On Holding AG Class A Ordinary Shares,NYSE
 ONTO,Onto Innovation Inc.,NYSE
 OPCH,Option Care Health Inc.,NASDAQ
-OPLN,"OPENLANE, Inc.",NYSE
 OPRT,Oportun Financial Corporation,NASDAQ
 OR,OR Royalties Inc.,NYSE
 ORA,"Ormat Technologies, Inc.",NYSE
@@ -1085,7 +1099,6 @@ OZK,Bank OZK,NASDAQ
 P,Everpure Inc. Class A Common Stock,NYSE
 PAAS,Pan American Silver Corp.,NYSE
 PACS,"PACS Group, Inc.",NYSE
-PAG,Penske Automotive Group Inc.,NYSE
 PANW,"Palo Alto Networks, Inc.",NASDAQ
 PAR,Par Technology Corp.,NYSE
 PARR,Par Pacific Holdings Inc.,NYSE
@@ -1093,6 +1106,7 @@ PATH,"UiPath, Inc. Class A Common Stock",NYSE
 PATK,"Patrick Industries, Inc.",NASDAQ
 PAY,"Paymentus Holdings, Inc. Class A Common Stock",NYSE
 PAYC,"Paycom Software, Inc.",NYSE
+PAYS,Paysign Inc.,NASDAQ
 PAYX,Paychex Inc.,NASDAQ
 PB,"Prosperity Bancshares, Inc.",NYSE
 PBA,Pembina Pipeline Corp.,NYSE
@@ -1172,6 +1186,7 @@ PSNL,"Personalis, Inc.",NASDAQ
 PSX,Phillips 66,NYSE
 PTC,PTC Inc.,NASDAQ
 PTCT,"PTC Therapeutics, Inc.",NASDAQ
+PTEN,"Patterson-UTI Energy, Inc. Common Stock",NASDAQ
 PTGX,"Protagonist Therapeutics, Inc.",NASDAQ
 PTRN,Pattern Group Inc. Series A Common Stock,NASDAQ
 PUBM,PubMatic Inc. Class A Common Stock,NASDAQ
@@ -1192,7 +1207,6 @@ QTWO,"Q2 Holdings, Inc.",NYSE
 QURE,uniQure N.V.,NASDAQ
 QXO,QXO Inc.,NYSE
 RAL,Ralliant Corporation,NYSE
-RAMP,"LiveRamp Holdings, Inc.",NYSE
 RAPP,"Rapport Therapeutics, Inc.",NASDAQ
 RARE,Ultragenyx Pharmaceutical Inc.,NASDAQ
 RBA,RB Global Inc.,NYSE
@@ -1229,6 +1243,7 @@ RMD,ResMed Inc.,NYSE
 RNG,"RingCentral, Inc. Class A Common Stock",NYSE
 RNST,Renasant Corp.,NYSE
 ROAD,"Construction Partners, Inc. Class A Common Stock",NASDAQ
+ROCK,"Gibraltar Industries, Inc.",NASDAQ
 ROIV,Roivant Sciences Ltd.,NASDAQ
 ROK,Rockwell Automation Inc.,NYSE
 ROKU,"Roku, Inc. Class A Common Stock",NASDAQ
@@ -1243,6 +1258,7 @@ RRR,"Red Rock Resorts, Inc.",NASDAQ
 RRX,Regal Rexnord Corporation,NYSE
 RSG,Republic Services Inc.,NYSE
 RSI,"Rush Street Interactive, Inc. Class A Common Stock",NYSE
+RSKD,Riskified Ltd. Class A Ordinary Shares,NYSE
 RTX,RTX Corporation,NYSE
 RUSHA,"Rush Enterprises, Inc. Class A Common Stock",NASDAQ
 RVLV,Revolve Group Inc. Class A Common Stock,NYSE
@@ -1283,6 +1299,7 @@ SFNC,Simmons First National Corporation Class A Common Stock,NASDAQ
 SG,Sweetgreen Inc. Class A Common Stock,NYSE
 SGHC,Super Group (SGHC) Limited,NYSE
 SGI,Somnigroup International Inc.,NYSE
+SGMT,Sagimet Biosciences Inc. Series A Common Stock,NASDAQ
 SGRY,Surgery Partners Inc.,NASDAQ
 SHAK,"Shake Shack, Inc. Class A Common Stock",NYSE
 SHAZ,SharonAI Holdings Inc.,NASDAQ
@@ -1299,19 +1316,22 @@ SITM,SiTime Corporation,NASDAQ
 SJM,The J. M. Smucker Company,NYSE
 SKE,Skeena Resources Limited,NYSE
 SKY,"Champion Homes, Inc.",NYSE
-SLB,SLB N.V.,NYSE
+SLB,SLB Ltd.,NYSE
 SLDE,"Slide Insurance Holdings, Inc. Common Stock",NASDAQ
+SLF,Sun Life Financial Inc.,NYSE
 SLGN,Silgan Holdings Inc.,NYSE
 SLM,SLM Corp.,NASDAQ
 SLS,"SELLAS Life Sciences Group, Inc.",NASDAQ
 SM,SM Energy Company,NYSE
 SMCI,Super Micro Computer Inc.,NASDAQ
 SMG,The Scotts Miracle-Gro Company,NYSE
+SMMT,Summit Therapeutics Inc.,NASDAQ
 SMPL,The Simply Good Foods Company,NASDAQ
 SMTC,Semtech Corporation,NASDAQ
 SN,"SharkNinja, Inc.",NYSE
 SNDK,Sandisk Corp.,NASDAQ
 SNDR,Schneider National Inc. Class B Common Stock,NYSE
+SNDX,"Syndax Pharmaceuticals, Inc.",NASDAQ
 SNEX,StoneX Group Inc.,NASDAQ
 SNOW,Snowflake Inc. Common Stock,NYSE
 SNPS,Synopsys Inc.,NASDAQ
@@ -1342,7 +1362,6 @@ SRZN,"Surrozen, Inc.",NASDAQ
 SSB,SouthState Bank Corporation Common Stock,NYSE
 SSMR,Sunshine Silver Mining & Refining Company,NYSE
 SSNC,"SS&C Technologies Holdings, Inc.",NASDAQ
-SSNT,SilverSun Technologies Inc,NASDAQ
 SSRM,SSR Mining Inc.,NASDAQ
 ST,Sensata Technologies Holding plc,NYSE
 STAA,STAAR Surgical Company,NASDAQ
@@ -1366,6 +1385,7 @@ SWBI,"Smith & Wesson Brands, Inc.",NASDAQ
 SWK,Stanley Black & Decker Inc.,NYSE
 SWKS,"Skyworks Solutions, Inc.",NASDAQ
 SWX,"Southwest Gas Holdings, Inc.",NYSE
+SXC,SunCoke Energy Inc.,NYSE
 SYF,Synchrony Financial,NYSE
 SYK,Stryker Corp.,NYSE
 SYM,Symbotic Inc. Class A Common Stock,NASDAQ
@@ -1379,6 +1399,7 @@ TAP,Molson Coors Beverage Company Class B Common Stock,NYSE
 TARS,Tarsus Pharmaceuticals Inc.,NASDAQ
 TBBB,BBB Foods Inc. Class A Common Stock,NYSE
 TBBK,"The Bancorp, Inc.",NASDAQ
+TCBI,"Texas Capital Bancshares, Inc.",NASDAQ
 TD,Toronto-Dominion Bank,NYSE
 TDC,Teradata Corporation,NYSE
 TDS,"Telephone and Data Systems, Inc.",NYSE
@@ -1401,10 +1422,10 @@ TH,Target Hospitality Corp.,NASDAQ
 THC,Tenet Healthcare Corp.,NYSE
 THO,"Thor Industries, Inc.",NYSE
 THRM,Gentherm Inc.,NASDAQ
+TIC,"TIC Solutions, Inc.",NYSE
 TIGO,Millicom International Cellular S.A.,NASDAQ
 TILE,"Interface, Inc.",NASDAQ
 TJX,"The TJX Companies, Inc.",NYSE
-TK,Teekay Corporation Ltd. Common Stock,NYSE
 TKO,"TKO Group Holdings, Inc. Class A Common Stock",NYSE
 TKR,The Timken Company,NYSE
 TLN,Talen Energy Corporation,NASDAQ
@@ -1520,15 +1541,15 @@ VRSN,"VeriSign, Inc.",NASDAQ
 VRT,Vertiv Holdings Co Class A Common Stock,NYSE
 VRTX,Vertex Pharmaceuticals Incorporated Common Stock,NASDAQ
 VSAT,Viasat Inc.,NASDAQ
-VSEC,VSE Corporation Common Stock,NASDAQ
 VSH,"Vishay Intertechnology, Inc.",NYSE
 VSNT,Versant Media Group Inc. Class A Common Stock,NASDAQ
 VST,Vistra Corp.,NYSE
-VSTS,Vestis Corporation Common Stock,NYSE
+VSTS,Vestis Corporation,NYSE
 VSXY,Victoria's Secret & Co.,NYSE
 VTRS,Viatris Inc.,NASDAQ
 VTS,Vitesse Energy Inc.,NYSE
 VVV,Valvoline Inc.,NYSE
+VYX,NCR Voyix Corporation,NYSE
 VZ,Verizon Communications Inc.,NYSE
 W,Wayfair Inc. Class A Common Stock,NYSE
 WAB,Wabtec Corporation,NYSE
@@ -1557,12 +1578,13 @@ WIX,Wix.com Ltd.,NASDAQ
 WK,Workiva Inc. Class A Common Stock,NYSE
 WKC,World Kinect Corporation,NYSE
 WLK,Westlake Corporation,NYSE
-WLTH,Wealthfront Corporation,NYSE
+WLTW,Willis Towers Watson Public Limited Company,NASDAQ
 WM,Waste Management Inc.,NYSE
 WMB,"The Williams Companies, Inc.",NYSE
 WMG,Warner Music Group Corp.,NASDAQ
 WMS,"Advanced Drainage Systems, Inc.",NYSE
 WMT,Walmart Inc.,NASDAQ
+WNC,Wabash National Corp.,NYSE
 WOLF,Wolfspeed Inc.,NYSE
 WPM,Wheaton Precious Metals Corp.,NYSE
 WRB,W. R. Berkley Corporation,NYSE
@@ -1578,6 +1600,7 @@ WTFC,Wintrust Financial Corporation,NASDAQ
 WTRG,Essential Utilities Inc.,NYSE
 WTTR,Select Water Solutions Inc. Class A,NYSE
 WTW,Willis Towers Watson Public Limited Company,NASDAQ
+WULF,TeraWulf Inc.,NASDAQ
 WWD,"Woodward, Inc.",NASDAQ
 WWW,"Wolverine World Wide, Inc.",NYSE
 WYNN,"Wynn Resorts, Limited",NASDAQ
