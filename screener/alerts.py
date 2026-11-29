@@ -89,8 +89,25 @@ MARKET_LINE = {
 # ---------------------------------------------------------------------------
 # daily
 # ---------------------------------------------------------------------------
-def watchlist_alerts(old: pd.DataFrame, new: pd.DataFrame, state: dict) -> list[str]:
-    """New volume-confirmed breakouts, and setups that failed."""
+def trade_plan_lines(entry: float, stop: float, avg_gain: float | None = None) -> list[str]:
+    """SL and staged take-profit targets in R (risk per share), as on the Position size page."""
+    r = entry - stop
+    if not (r > 0):
+        return []
+    tp1, tp2 = entry + 2 * r, entry + 3 * r
+    lines = [
+        f"   SL ${stop:,.2f} ({stop / entry - 1:+.1%}) · 1R = ${r:,.2f}",
+        f"   TP1 ${tp1:,.2f} ({tp1 / entry - 1:+.1%}, 2R): sell half, move SL to breakeven ${entry:,.2f}",
+        f"   TP2 ${tp2:,.2f} ({tp2 / entry - 1:+.1%}, 3R): back stop at +1R (${entry + r:,.2f}), let the rest run",
+    ]
+    if avg_gain is not None and avg_gain > 0:
+        lines.append(f"   Your average winner: ${entry * (1 + avg_gain):,.2f} ({avg_gain:+.1%})")
+    return lines
+
+
+def watchlist_alerts(old: pd.DataFrame, new: pd.DataFrame, state: dict,
+                     avg_gain: float | None = None) -> list[str]:
+    """New volume-confirmed breakouts, with SL and take-profit targets."""
     out = []
     if new.empty:
         return out
@@ -102,10 +119,12 @@ def watchlist_alerts(old: pd.DataFrame, new: pd.DataFrame, state: dict) -> list[
             lead = "★ RS line leads" if str(r.get("rs_line_leads")) == "True" else (
                 "RS line ✓" if str(r.get("rs_line_high")) == "True" else "RS line ✗")
             eps = "EPS ✓" if str(r.get("eps_pass")) == "True" else "EPS ✗"
-            out.append(f"🟢 <b>{esc(sym)}</b> breakout: close ${_f(r['close']):,.2f} over pivot "
-                       f"${_f(r['pivot']):,.2f} on {_f(r.get('breakout_vol_ratio')):.1f}× volume. "
-                       f"Stop ${_f(r['stop']):,.2f}, risk at entry {_f(r.get('entry_risk')):.1%}. "
-                       f"RS {_f(r.get('rs_rating')):.0f} · {lead} · {eps}")
+            entry, stop = _f(r["close"]), _f(r["stop"])
+            msg = [f"🟢 <b>{esc(sym)}</b> breakout at ${entry:,.2f} (pivot ${_f(r['pivot']):,.2f}, "
+                   f"{_f(r.get('breakout_vol_ratio')):.1f}× volume)",
+                   *trade_plan_lines(entry, stop, avg_gain),
+                   f"   RS {_f(r.get('rs_rating')):.0f} · {lead} · {eps}"]
+            out.append("\n".join(msg))
             state[key] = True
     return out
 

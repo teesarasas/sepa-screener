@@ -335,7 +335,13 @@ def run_daily(client) -> None:
     next_reports = sc.set_index("symbol")["next_report"].to_dict() if "next_report" in sc else {}
     msgs = A.market_alert(mk, state)
     msgs += A.position_alerts(trades, exits, prices, next_reports, state, date.today())
-    msgs += A.watchlist_alerts(old, wl, state)
+    avg_gain = None
+    if not trades.empty:
+        t = J.enrich(trades, exits)
+        perf = J.performance(t[t["status"] == "closed"]) if not t.empty else {}
+        if perf and perf["trades"] >= 5 and perf["avg_gain"] == perf["avg_gain"]:
+            avg_gain = perf["avg_gain"]
+    msgs += A.watchlist_alerts(old, wl, state, avg_gain)
     send_alerts(msgs, f"<b>SEPA daily check</b> · close of {as_of}")
     save_json(ALERT_STATE_PATH, state)
 
