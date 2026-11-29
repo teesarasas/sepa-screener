@@ -105,6 +105,33 @@ def trade_plan_lines(entry: float, stop: float, avg_gain: float | None = None) -
     return lines
 
 
+def breakout_message(r: dict, avg_gain: float | None = None) -> str:
+    """One breakout alert: price, SL/TP plan, RS and EPS."""
+    lead = "★ RS line leads" if str(r.get("rs_line_leads")) == "True" else (
+        "RS line ✓" if str(r.get("rs_line_high")) == "True" else "RS line ✗")
+    eps = "EPS ✓" if str(r.get("eps_pass")) == "True" else "EPS ✗"
+    entry, stop = _f(r["close"]), _f(r["stop"])
+    msg = [f"🟢 <b>{esc(r['symbol'])}</b> breakout at ${entry:,.2f} (pivot ${_f(r['pivot']):,.2f}, "
+           f"{_f(r.get('breakout_vol_ratio')):.1f}× volume)",
+           *trade_plan_lines(entry, stop, avg_gain),
+           f"   RS {_f(r.get('rs_rating')):.0f} · {lead} · {eps}"]
+    return "\n".join(msg)
+
+
+def plan_entry(r: dict) -> float:
+    """Ready: buy at the pivot. Already broken out: today's price."""
+    return max(_f(r.get("close")), _f(r.get("pivot")))
+
+
+def compact_plan(r: dict) -> str:
+    entry, stop = plan_entry(r), _f(r.get("stop"))
+    risk = entry - stop
+    if not (risk > 0):
+        return ""
+    return (f"   SL ${stop:,.2f} ({stop/entry-1:+.1%}) · TP1 ${entry+2*risk:,.2f} (2R) · "
+            f"TP2 ${entry+3*risk:,.2f} (3R)")
+
+
 def watchlist_alerts(old: pd.DataFrame, new: pd.DataFrame, state: dict,
                      avg_gain: float | None = None) -> list[str]:
     """New volume-confirmed breakouts, with SL and take-profit targets."""
@@ -116,15 +143,8 @@ def watchlist_alerts(old: pd.DataFrame, new: pd.DataFrame, state: dict,
         sym, status = r["symbol"], str(r.get("vcp_status"))
         key = f"wl:{sym}:{r.get('pivot_date')}:{status}"
         if status == "Breakout" and prev.get(sym) != "Breakout" and key not in state:
-            lead = "★ RS line leads" if str(r.get("rs_line_leads")) == "True" else (
-                "RS line ✓" if str(r.get("rs_line_high")) == "True" else "RS line ✗")
-            eps = "EPS ✓" if str(r.get("eps_pass")) == "True" else "EPS ✗"
-            entry, stop = _f(r["close"]), _f(r["stop"])
-            msg = [f"🟢 <b>{esc(sym)}</b> breakout at ${entry:,.2f} (pivot ${_f(r['pivot']):,.2f}, "
-                   f"{_f(r.get('breakout_vol_ratio')):.1f}× volume)",
-                   *trade_plan_lines(entry, stop, avg_gain),
-                   f"   RS {_f(r.get('rs_rating')):.0f} · {lead} · {eps}"]
-            out.append("\n".join(msg))
+            msg = [breakout_message(r, avg_gain)]
+            out.append(msg[0])
             state[key] = True
     return out
 
@@ -227,4 +247,7 @@ def weekly_summary(mk: dict, wl: pd.DataFrame, as_of: str | None) -> str:
                 star = " ★" if r["_lead"] >= 2 else (" ✓" if r["_lead"] == 1 else "")
                 lines.append(f"• <b>{esc(r['symbol'])}</b> {esc(r['vcp_status'])}: pivot ${_f(r['pivot']):,.2f}, "
                              f"RS {_f(r['rs_rating']):.0f}{star}")
+                plan = compact_plan(r)
+                if plan:
+                    lines.append(plan)
     return "\n".join(lines)

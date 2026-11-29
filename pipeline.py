@@ -275,6 +275,35 @@ def run_weekly(client, rebuild: bool = False) -> None:
 # ---------------------------------------------------------------------------
 # daily
 # ---------------------------------------------------------------------------
+def journal_avg_gain(trades, exits):
+    """Average winner from the journal, once there are at least 5 closed trades."""
+    if trades is None or trades.empty:
+        return None
+    t = J.enrich(trades, exits)
+    perf = J.performance(t[t["status"] == "closed"]) if not t.empty else {}
+    if perf and perf["trades"] >= 5 and perf["avg_gain"] == perf["avg_gain"]:
+        return perf["avg_gain"]
+    return None
+
+
+def sample_breakout(avg_gain=None) -> str | None:
+    """A sample breakout alert built from a real watchlist stock (no API calls)."""
+    if not WATCH_PATH.exists():
+        return None
+    wl = pd.read_csv(WATCH_PATH)
+    if wl.empty or "stop" not in wl:
+        return None
+    order = {"Breakout": 0, "Breakout (weak volume)": 1, "Ready": 2}
+    wl = wl[wl["vcp_status"].isin(order) & (wl["stop"] > 0)].copy()
+    if wl.empty:
+        return None
+    wl["_o"] = wl["vcp_status"].map(order)
+    r = wl.sort_values(["_o", "rs_rating"], ascending=[True, False]).iloc[0].to_dict()
+    r["close"] = A.plan_entry(r)
+    return ("🧪 <b>Sample breakout alert</b> (format test, not a signal):\n"
+            + A.breakout_message(r, avg_gain))
+
+
 def run_daily(client) -> None:
     C.CACHE_DIR.mkdir(parents=True, exist_ok=True)
     wl = pd.read_csv(WATCH_PATH) if WATCH_PATH.exists() else pd.DataFrame()
@@ -335,13 +364,7 @@ def run_daily(client) -> None:
     next_reports = sc.set_index("symbol")["next_report"].to_dict() if "next_report" in sc else {}
     msgs = A.market_alert(mk, state)
     msgs += A.position_alerts(trades, exits, prices, next_reports, state, date.today())
-    avg_gain = None
-    if not trades.empty:
-        t = J.enrich(trades, exits)
-        perf = J.performance(t[t["status"] == "closed"]) if not t.empty else {}
-        if perf and perf["trades"] >= 5 and perf["avg_gain"] == perf["avg_gain"]:
-            avg_gain = perf["avg_gain"]
-    msgs += A.watchlist_alerts(old, wl, state, avg_gain)
+    msgs += A.watchlist_alerts(old, wl, state, journal_avg_gain(trades, exits))
     send_alerts(msgs, f"<b>SEPA daily check</b> · close of {as_of}")
     save_json(ALERT_STATE_PATH, state)
 
@@ -396,7 +419,7 @@ def main(argv=None) -> int:
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
     C.CACHE_DIR.mkdir(parents=True, exist_ok=True)
     if a.mode == "test-alert":
-        trades, _ = load_open_journal()
+        trades, exits = load_open_journal()
         n_open = int((trades["status"] == "open").sum()) if not trades.empty else 0
         journal = (f"Journal connected: {n_open} open trade(s)." if os.environ.get("SUPABASE_URL")
                    else "Journal not connected (SUPABASE_URL / SUPABASE_SERVICE_KEY secrets missing).")
@@ -404,6 +427,9 @@ def main(argv=None) -> int:
         if not ok:
             log.error("test alert failed: check TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID")
             return 1
+        sample = sample_breakout(journal_avg_gain(trades, exits))
+        if sample:
+            A.send(sample)
         return 0
     client = TwelveDataClient(C.API_KEY, C.CREDITS_PER_MIN)
     if a.mode == "weekly":
