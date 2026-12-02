@@ -103,7 +103,7 @@ The **market banner** uses SPY and QQQ: green when both are in an uptrend, amber
 
 ## Trading journal (Journal tab)
 
-Stores your trades in your Supabase project, in the tables `sepa_stock_trade` and `sepa_stock_trade_exit`. Create them once with `setup/supabase_trades.sql`.
+Stores your trades in your Supabase project, in the tables `sepa_stock_trade` and `sepa_stock_trade_exit`. Create them once with `setup/supabase_trades.sql`. If you created them before fees were added, also run `setup/add_fees.sql` once. Buy and sell fees (USD) are entered in the Save to Journal and Record a sell forms; all P&L, returns and R in the Journal are after fees.
 
 - **Setup:** add `SUPABASE_URL` and `SUPABASE_SERVICE_KEY` (Supabase → Project Settings → API → service_role) to the Streamlit app's secrets. Also set `APP_PASSWORD`, because the journal can write to your database.
 - **Open positions** show the price, return, R-multiple and the next action from the exit plan:

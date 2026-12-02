@@ -817,7 +817,10 @@ def tab_sizing(wl: pd.DataFrame, mk: dict | None = None, sc: pd.DataFrame | None
         d = c2.date_input("Entry date", value=date.today())
         ep = c3.number_input("Price paid ($)", min_value=0.0, step=0.01, value=round(entry, 2))
         sh = c4.number_input("Shares bought", min_value=0.0, step=1.0, value=float(shares))
-        notes = st.text_input("Notes (why you took it)")
+        c5, c6 = st.columns([1, 3])
+        fee = c5.number_input("Fee ($)", min_value=0.0, step=0.01, value=0.0,
+                              help="Commission and other charges on this buy, in USD. 0 if none.")
+        notes = c6.text_input("Notes (why you took it)")
         st.caption(f"Initial stop ${stop:,.2f} (from above) · {size_pick} size · market {state}")
         if st.form_submit_button("Save to Journal", type="primary"):
             if not ticker:
@@ -828,9 +831,10 @@ def tab_sizing(wl: pd.DataFrame, mk: dict | None = None, sc: pd.DataFrame | None
                 st.error("The stop must be below the price paid.")
             else:
                 try:
-                    j.add_trade(trade_row(ticker, info if ticker == sym else {}, d, ep, sh, stop, notes, mk or {}))
+                    j.add_trade(trade_row(ticker, info if ticker == sym else {}, d, ep, sh, stop, notes, mk or {}, fee))
                     load_journal.clear()
-                    st.success(f"Saved {ticker}: {sh:g} shares at ${ep:,.2f}, stop ${stop:,.2f}. "
+                    fee_txt = f", fee ${fee:,.2f}" if fee else ""
+                    st.success(f"Saved {ticker}: {sh:g} shares at ${ep:,.2f}{fee_txt}, stop ${stop:,.2f}. "
                                "It's now tracked in the Journal tab and by the daily alerts.")
                 except J.JournalError as e:
                     st.error(f"Couldn't save: {e}")
@@ -852,7 +856,8 @@ def load_journal(url: str, _key: str) -> tuple[pd.DataFrame, pd.DataFrame]:
     return j.trades(), j.exits()
 
 
-def trade_row(sym: str, info: dict, d, ep: float, sh: float, sp: float, notes: str, mk: dict) -> dict:
+def trade_row(sym: str, info: dict, d, ep: float, sh: float, sp: float, notes: str, mk: dict,
+              fee: float = 0.0) -> dict:
     """A sepa_stock_trade row, with the setup at entry taken from the dashboard."""
     eps = info.get("eps_pass") if info else None
     if isinstance(eps, float) and math.isnan(eps):
@@ -861,6 +866,7 @@ def trade_row(sym: str, info: dict, d, ep: float, sh: float, sp: float, notes: s
     return {
         "symbol": sym, "entry_date": d.isoformat(), "entry_price": float(ep), "shares": float(sh),
         "initial_stop": float(sp), "current_stop": float(sp), "status": "open", "notes": notes or None,
+        "entry_fee": float(fee or 0.0),
         "signal_at_entry": _clean(info.get("vcp_status")) if info else None,
         "pivot": _clean(num(info.get("pivot"))) if info else None,
         "rs_rating": int(rs) if not math.isnan(rs) else None,
@@ -947,7 +953,8 @@ def tab_journal(sc: pd.DataFrame, wl: pd.DataFrame, mk: dict) -> None:
             rows.append({
                 "Symbol": sym, "Entered": r["entry_date"], "Entry": r["entry_price"], "Shares left": r["shares_left"],
                 "Stop": stop, "Price": price,
-                "Open P&L": (price - r["entry_price"]) * r["shares_left"] if not math.isnan(price) else None,
+                "Open P&L": ((price - r["entry_price"]) * r["shares_left"] - float(r.get("open_fee", 0.0))
+                             if not math.isnan(price) else None),
                 "Return": price / r["entry_price"] - 1 if not math.isnan(price) else None,
                 "Realized": r["realized_pnl"], "Stage": stage,
             })
@@ -956,8 +963,8 @@ def tab_journal(sc: pd.DataFrame, wl: pd.DataFrame, mk: dict) -> None:
             "Entry": st.column_config.NumberColumn(format="$%.2f"),
             "Stop": st.column_config.NumberColumn(format="$%.2f"),
             "Price": st.column_config.NumberColumn(format="$%.2f", help="Latest daily close"),
-            "Open P&L": st.column_config.NumberColumn(format="$%.2f"),
-            "Realized": st.column_config.NumberColumn(format="$%.2f", help="From partial sells so far"),
+            "Open P&L": st.column_config.NumberColumn(format="$%.2f", help="After the buy fee"),
+            "Realized": st.column_config.NumberColumn(format="$%.2f", help="From partial sells so far, after fees"),
             "Return": st.column_config.NumberColumn(format="percent"),
             "Shares left": st.column_config.NumberColumn(format="%g"),
         })
@@ -978,10 +985,12 @@ def tab_journal(sc: pd.DataFrame, wl: pd.DataFrame, mk: dict) -> None:
             with st.form("j_sell", clear_on_submit=True):
                 pick = st.selectbox("Trade", list(opts))
                 r = opts[pick]
-                c1, c2, c3 = st.columns(3)
+                c1, c2, c3, c4 = st.columns(4)
                 d = c1.date_input("Exit date", value=date.today())
                 xp = c2.number_input("Exit price", min_value=0.0, step=0.01)
                 xs = c3.number_input("Shares sold", min_value=0.0, step=1.0, value=float(r["shares_left"]))
+                xf = c4.number_input("Fee ($)", min_value=0.0, step=0.01, value=0.0,
+                                     help="Commission, SEC/FINRA fees and other charges on this sell, in USD.")
                 reason = st.selectbox("Reason", ["2R: sold half", "Back stop hit", "Initial stop hit",
                                                  "Sold into strength", "Sell signal", "Before earnings", "Other"])
                 if st.form_submit_button("Save sell", type="primary"):
@@ -993,7 +1002,7 @@ def tab_journal(sc: pd.DataFrame, wl: pd.DataFrame, mk: dict) -> None:
                     else:
                         try:
                             j.add_exit({"trade_id": int(r["id"]), "exit_date": d.isoformat(), "exit_price": xp,
-                                        "shares": xs, "reason": reason})
+                                        "shares": xs, "reason": reason, "fee": float(xf)})
                             if r["shares_left"] - xs <= 1e-9:
                                 j.update_trade(int(r["id"]), {"status": "closed"})
                             refresh()
@@ -1052,15 +1061,16 @@ def tab_journal(sc: pd.DataFrame, wl: pd.DataFrame, mk: dict) -> None:
     m[2].metric("Avg gain", pct(perf["avg_gain"]))
     m[3].metric("Avg loss", pct(perf["avg_loss"]))
     m[4].metric("Avg R", f"{perf['avg_r']:+.2f}R", help="Average result in multiples of initial risk. Above 0 = an edge.")
-    m[5].metric("Total P&L", money(perf["total_pnl"]))
+    m[5].metric("Total P&L", money(perf["total_pnl"]), help="After fees")
     ratio = perf["gain_loss_ratio"]
     st.caption(f"Gain/loss ratio {ratio:.1f}× · best {perf['best']} · worst {perf['worst']}. "
                "Minervini aims for average gains at least 2–3× average losses."
                if not math.isnan(ratio) else f"Best {perf['best']} · worst {perf['worst']}.")
+    if perf.get("total_fees"):
+        st.caption(f"Fees paid on closed trades: {money(perf['total_fees'])}. All P&L, returns and R above are after fees.")
 
     if not exits.empty:
-        e = exits.merge(trades[["id", "entry_price"]], left_on="trade_id", right_on="id")
-        e["pnl"] = (pd.to_numeric(e["exit_price"]) - pd.to_numeric(e["entry_price"])) * pd.to_numeric(e["shares"])
+        e = J.exit_pnl(trades, exits)
         curve = e.groupby("exit_date")["pnl"].sum().sort_index().cumsum()
         fig = go.Figure(go.Scatter(x=curve.index, y=curve.values, mode="lines+markers",
                                    line=dict(color=MA_COLORS[theme_type()]["SMA50"], width=2),
@@ -1083,12 +1093,13 @@ def tab_journal(sc: pd.DataFrame, wl: pd.DataFrame, mk: dict) -> None:
         show = closed.assign(ret=closed["realized_pnl"] / (closed["entry_price"] * closed["shares"]),
                              r=closed["realized_pnl"] / closed["risk_dollars"])
         want = ["symbol", "entry_date", "last_exit_date", "entry_price", "avg_exit", "shares",
-                "realized_pnl", "ret", "r", "rs_line", "eps_pass", "market_state", "notes"]
+                "fees", "realized_pnl", "ret", "r", "rs_line", "eps_pass", "market_state", "notes"]
         st.dataframe(show[[c for c in want if c in show]],
                      hide_index=True, width="stretch", column_config={
                          "entry_price": st.column_config.NumberColumn("Entry", format="$%.2f"),
                          "avg_exit": st.column_config.NumberColumn("Avg exit", format="$%.2f"),
-                         "realized_pnl": st.column_config.NumberColumn("P&L", format="$%.2f"),
+                         "fees": st.column_config.NumberColumn("Fees", format="$%.2f"),
+                         "realized_pnl": st.column_config.NumberColumn("P&L", format="$%.2f", help="After fees"),
                          "ret": st.column_config.NumberColumn("Return", format="percent"),
                          "r": st.column_config.NumberColumn("R", format="%+.2f"),
                      })

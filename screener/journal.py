@@ -55,10 +55,22 @@ class SupabaseJournal:
 
     # -- writes
     def add_trade(self, row: dict) -> dict:
-        return self._req("POST", TRADES, body=row, prefer="return=representation")[0]
+        return self._insert(TRADES, row, "entry_fee")
 
     def add_exit(self, row: dict) -> dict:
-        return self._req("POST", EXITS, body=row, prefer="return=representation")[0]
+        return self._insert(EXITS, row, "fee")
+
+    def _insert(self, table: str, row: dict, fee_col: str) -> dict:
+        row = dict(row)
+        if not row.get(fee_col):
+            row.pop(fee_col, None)  # zero fee: also works before the fee columns exist
+        try:
+            return self._req("POST", table, body=row, prefer="return=representation")[0]
+        except JournalError as e:
+            if fee_col in str(e):
+                raise JournalError("The fee columns don't exist in Supabase yet. Run setup/add_fees.sql "
+                                   "in the Supabase SQL Editor once, then save again.") from e
+            raise
 
     def update_trade(self, trade_id: int, fields: dict) -> None:
         self._req("PATCH", TRADES, {"id": f"eq.{trade_id}"}, fields, prefer="return=minimal")
@@ -78,35 +90,65 @@ def _f(x) -> float:
         return math.nan
 
 
+def _fee(df: pd.DataFrame, col: str) -> pd.Series:
+    """Fee column as numbers; 0 when missing (rows saved before fees existed)."""
+    if col not in df:
+        return pd.Series(0.0, index=df.index)
+    return pd.to_numeric(df[col], errors="coerce").fillna(0.0)
+
+
+def exit_pnl(trades: pd.DataFrame, exits: pd.DataFrame) -> pd.DataFrame:
+    """One row per sell with gross P&L, fees and net P&L. Each sell carries its own
+    fee plus the share of the buy fee for the shares it sold."""
+    if trades.empty or exits.empty:
+        return pd.DataFrame(columns=["trade_id", "exit_date", "shares", "proceeds", "gross_pnl", "fees", "pnl"])
+    t = trades[["id", "entry_price", "shares"]].copy()
+    t["entry_price"] = pd.to_numeric(t["entry_price"], errors="coerce")
+    t["shares"] = pd.to_numeric(t["shares"], errors="coerce")
+    t["entry_fee"] = _fee(trades, "entry_fee")
+    e = exits.copy()
+    e["exit_price"] = pd.to_numeric(e["exit_price"], errors="coerce")
+    e["shares"] = pd.to_numeric(e["shares"], errors="coerce")
+    e["exit_fee"] = _fee(e, "fee")
+    e = e.merge(t.rename(columns={"id": "_tid", "shares": "_trade_shares"}),
+                left_on="trade_id", right_on="_tid", how="inner")
+    e["proceeds"] = e["exit_price"] * e["shares"]
+    e["gross_pnl"] = (e["exit_price"] - e["entry_price"]) * e["shares"]
+    e["fees"] = e["exit_fee"] + e["entry_fee"] * e["shares"] / e["_trade_shares"]
+    e["pnl"] = e["gross_pnl"] - e["fees"]
+    return e
+
+
 def enrich(trades: pd.DataFrame, exits: pd.DataFrame) -> pd.DataFrame:
-    """Per-trade totals: shares sold/left, realized P&L, average exit, R per share."""
+    """Per-trade totals: shares sold/left, realized P&L after fees, average exit, R per share."""
     if trades.empty:
         return trades
     t = trades.copy()
     for c in ("entry_price", "shares", "initial_stop", "current_stop"):
         t[c] = pd.to_numeric(t[c], errors="coerce")
+    t["entry_fee"] = _fee(t, "entry_fee")
     t["risk_per_share"] = t["entry_price"] - t["initial_stop"]
     t["risk_dollars"] = t["risk_per_share"] * t["shares"]
-    if exits.empty:
+    e = exit_pnl(t, exits)
+    if e.empty:
         t["shares_sold"] = 0.0
         t["realized_pnl"] = 0.0
+        t["gross_pnl"] = 0.0
+        t["fees"] = 0.0
         t["avg_exit"] = math.nan
         t["last_exit_date"] = None
     else:
-        e = exits.copy()
-        e["exit_price"] = pd.to_numeric(e["exit_price"], errors="coerce")
-        e["shares"] = pd.to_numeric(e["shares"], errors="coerce")
-        e = e.merge(t[["id", "entry_price"]], left_on="trade_id", right_on="id", how="inner", suffixes=("", "_t"))
-        e["pnl"] = (e["exit_price"] - e["entry_price"]) * e["shares"]
-        e["proceeds"] = e["exit_price"] * e["shares"]
         g = e.groupby("trade_id").agg(shares_sold=("shares", "sum"), realized_pnl=("pnl", "sum"),
+                                      gross_pnl=("gross_pnl", "sum"), fees=("fees", "sum"),
                                       proceeds=("proceeds", "sum"), last_exit_date=("exit_date", "max"))
         g["avg_exit"] = g["proceeds"] / g["shares_sold"]
-        t = t.merge(g[["shares_sold", "realized_pnl", "avg_exit", "last_exit_date"]],
+        t = t.merge(g[["shares_sold", "realized_pnl", "gross_pnl", "fees", "avg_exit", "last_exit_date"]],
                     left_on="id", right_index=True, how="left")
-        t["shares_sold"] = t["shares_sold"].fillna(0.0)
-        t["realized_pnl"] = t["realized_pnl"].fillna(0.0)
+        for c in ("shares_sold", "realized_pnl", "gross_pnl", "fees"):
+            t[c] = t[c].fillna(0.0)
     t["shares_left"] = (t["shares"] - t["shares_sold"]).clip(lower=0)
+    # buy fee not yet charged to a sell (counts against open P&L)
+    t["open_fee"] = (t["entry_fee"] * t["shares_left"] / t["shares"]).fillna(0.0)
     return t
 
 
@@ -177,6 +219,7 @@ def performance(closed: pd.DataFrame) -> dict:
         "avg_r": c["r_mult"].mean(),
         "expectancy_r": c["r_mult"].mean(),
         "total_pnl": c["realized_pnl"].sum(),
+        "total_fees": c["fees"].sum() if "fees" in c else 0.0,
         "best": c.loc[c["ret"].idxmax(), "symbol"] + f" {c['ret'].max():+.1%}",
         "worst": c.loc[c["ret"].idxmin(), "symbol"] + f" {c['ret'].min():+.1%}",
     }
