@@ -34,3 +34,4 @@ date,symbol,vcp_status,pivot,close,breakout_vol_ratio,stop
 2026-12-02,ROP,Breakout (weak volume),487.47,490,0.0211206,453.72
 2026-12-02,EXPD,Breakout (weak volume),199.29,206.635,0.396532,191.87
 2026-12-02,FDS,Breakout (weak volume),323.99,328.05,0.522103,310.25
+2026-12-04,ROP,Breakout (weak volume),487.47,492.57,0.62742,453.72
