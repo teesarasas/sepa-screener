@@ -17,6 +17,12 @@
 "name": "AbbVie Inc.",
 "sector": "Healthcare"
 },
+"ABCL": {
+"fetched": "2026-12-05",
+"industry": "Biotechnology",
+"name": "AbCellera Biologics Inc.",
+"sector": "Healthcare"
+},
 "ABNB": {
 "fetched": "2026-10-19",
 "industry": "Travel Services",
@@ -209,6 +215,12 @@
 "name": "Ashland Inc.",
 "sector": "Basic Materials"
 },
+"ASND": {
+"fetched": "2026-12-05",
+"industry": "Biotechnology",
+"name": "Ascendis Pharma A/S",
+"sector": "Healthcare"
+},
 "ATKR": {
 "fetched": "2026-10-19",
 "industry": "Electrical Equipment & Parts",
@@ -263,11 +275,23 @@
 "name": "Avantor, Inc.",
 "sector": "Healthcare"
 },
+"AWK": {
+"fetched": "2026-12-05",
+"industry": "Utilities - Regulated Water",
+"name": "American Water Works Company, Inc.",
+"sector": "Utilities"
+},
 "AXGN": {
 "fetched": "2026-11-07",
 "industry": "Medical Devices",
 "name": "Axogen, Inc.",
 "sector": "Healthcare"
+},
+"AXTA": {
+"fetched": "2026-12-05",
+"industry": "Specialty Chemicals",
+"name": "Axalta Coating Systems Ltd.",
+"sector": "Basic Materials"
 },
 "AZTA": {
 "fetched": "2026-11-07",
@@ -701,6 +725,12 @@
 "name": "Crocs, Inc.",
 "sector": "Consumer Cyclical"
 },
+"CRWD": {
+"fetched": "2026-12-05",
+"industry": "Software - Infrastructure",
+"name": "CrowdStrike Holdings, Inc.",
+"sector": "Technology"
+},
 "CSX": {
 "fetched": "2026-11-07",
 "industry": "Railroads",
@@ -743,6 +773,12 @@
 "name": "Crane NXT, Co.",
 "sector": "Industrials"
 },
+"CXW": {
+"fetched": "2026-12-05",
+"industry": "Security & Protection Services",
+"name": "CoreCivic, Inc.",
+"sector": "Industrials"
+},
 "CYRX": {
 "fetched": "2026-10-19",
 "industry": "Integrated Freight & Logistics",
@@ -766,6 +802,12 @@
 "industry": "Medical Devices",
 "name": "Delcath Systems, Inc.",
 "sector": "Healthcare"
+},
+"DD": {
+"fetched": "2026-12-05",
+"industry": "Specialty Chemicals",
+"name": "DuPont de Nemours, Inc.",
+"sector": "Basic Materials"
 },
 "DDOG": {
 "fetched": "2026-10-19",
@@ -863,6 +905,12 @@
 "name": "Dynatrace Inc.",
 "sector": "Technology"
 },
+"DUOL": {
+"fetched": "2026-12-05",
+"industry": "Software - Application",
+"name": "Duolingo, Inc. Class A Common Stock",
+"sector": "Technology"
+},
 "DV": {
 "fetched": "2026-10-19",
 "industry": "Advertising Agencies",
@@ -905,6 +953,12 @@
 "name": "Encompass Health Corporation",
 "sector": "Healthcare"
 },
+"ELAN": {
+"fetched": "2026-12-05",
+"industry": "Drug Manufacturers - Specialty & Generic",
+"name": "Elanco Animal Health Incorporated",
+"sector": "Healthcare"
+},
 "ELF": {
 "fetched": "2026-11-07",
 "industry": "Household & Personal Products",
@@ -917,6 +971,12 @@
 "name": "Elevance Health, Inc.",
 "sector": "Healthcare"
 },
+"EMR": {
+"fetched": "2026-12-05",
+"industry": "Specialty Industrial Machinery",
+"name": "Emerson Electric Co.",
+"sector": "Industrials"
+},
 "ENOV": {
 "fetched": "2026-11-07",
 "industry": "Medical Devices",
@@ -928,6 +988,12 @@
 "industry": "Electrical Equipment & Parts",
 "name": "Energizer Holdings Inc.",
 "sector": "Industrials"
+},
+"ENTG": {
+"fetched": "2026-12-05",
+"industry": "Semiconductor Equipment & Materials",
+"name": "Entegris Inc.",
+"sector": "Technology"
 },
 "EOG": {
 "fetched": "2026-10-19",
@@ -1005,6 +1071,12 @@
 "fetched": "2026-10-19",
 "industry": "Integrated Freight & Logistics",
 "name": "Expeditors International of Washington Inc.",
+"sector": "Industrials"
+},
+"EXPO": {
+"fetched": "2026-12-05",
+"industry": "Engineering & Construction",
+"name": "Exponent Inc.",
 "sector": "Industrials"
 },
 "EZPW": {
@@ -1133,11 +1205,29 @@
 "name": "Frontdoor Inc.",
 "sector": "Consumer Cyclical"
 },
+"FTNT": {
+"fetched": "2026-12-05",
+"industry": "Software - Infrastructure",
+"name": "Fortinet, Inc.",
+"sector": "Technology"
+},
 "FTRE": {
 "fetched": "2026-10-19",
 "industry": "Biotechnology",
 "name": "Fortrea Holdings Inc.",
 "sector": "Healthcare"
+},
+"FTV": {
+"fetched": "2026-12-05",
+"industry": "Scientific & Technical Instruments",
+"name": "Fortive Corporation",
+"sector": "Technology"
+},
+"FWONK": {
+"fetched": "2026-12-05",
+"industry": "Entertainment",
+"name": "Liberty Media Corporation Series C Liberty Formula One Common Stock",
+"sector": "Communication Services"
 },
 "GAP": {
 "fetched": "2026-11-14",
@@ -1475,6 +1565,12 @@
 "name": "Integer Holdings Corporation",
 "sector": "Healthcare"
 },
+"ITT": {
+"fetched": "2026-12-05",
+"industry": "Specialty Industrial Machinery",
+"name": "ITT Inc.",
+"sector": "Industrials"
+},
 "J": {
 "fetched": "2026-11-14",
 "industry": "Engineering & Construction",
@@ -1630,6 +1726,12 @@
 "industry": "Leisure",
 "name": "Life Time Group Holdings, Inc.",
 "sector": "Consumer Cyclical"
+},
+"LYV": {
+"fetched": "2026-12-05",
+"industry": "Entertainment",
+"name": "Live Nation Entertainment, Inc.",
+"sector": "Communication Services"
 },
 "M": {
 "fetched": "2026-11-14",
@@ -1793,6 +1895,12 @@
 "name": "Microsoft Corporation Common Stock",
 "sector": "Technology"
 },
+"MSI": {
+"fetched": "2026-12-05",
+"industry": "Communication Equipment",
+"name": "Motorola Solutions, Inc.",
+"sector": "Technology"
+},
 "MSM": {
 "fetched": "2026-10-19",
 "industry": "Industrial Distribution",
@@ -1834,6 +1942,18 @@
 "industry": "Financial Data & Stock Exchanges",
 "name": "Nasdaq, Inc. Common Stock",
 "sector": "Financial Services"
+},
+"NEO": {
+"fetched": "2026-12-05",
+"industry": "Diagnostics & Research",
+"name": "NeoGenomics, Inc.",
+"sector": "Healthcare"
+},
+"NET": {
+"fetched": "2026-12-05",
+"industry": "Software - Infrastructure",
+"name": "Cloudflare, Inc. Class A Common Stock",
+"sector": "Technology"
 },
 "NIQ": {
 "fetched": "2026-11-07",
@@ -2165,6 +2285,12 @@
 "name": "PTC Inc.",
 "sector": "Technology"
 },
+"PTGX": {
+"fetched": "2026-12-05",
+"industry": "Biotechnology",
+"name": "Protagonist Therapeutics, Inc.",
+"sector": "Healthcare"
+},
 "PUBM": {
 "fetched": "2026-11-07",
 "industry": "Software - Application",
@@ -2213,6 +2339,12 @@
 "name": "QXO Inc.",
 "sector": "Industrials"
 },
+"RAL": {
+"fetched": "2026-12-05",
+"industry": "Electronic Components",
+"name": "Ralliant Corporation",
+"sector": "Technology"
+},
 "RAMP": {
 "fetched": "2026-11-07",
 "industry": "Software - Infrastructure",
@@ -2229,6 +2361,18 @@
 "fetched": "2026-10-19",
 "industry": "Medical Devices",
 "name": "Avita Medical, Inc.",
+"sector": "Healthcare"
+},
+"RCL": {
+"fetched": "2026-12-05",
+"industry": "Travel Services",
+"name": "Royal Caribbean Cruises Ltd.",
+"sector": "Consumer Cyclical"
+},
+"REGN": {
+"fetched": "2026-12-05",
+"industry": "Biotechnology",
+"name": "Regeneron Pharmaceuticals, Inc.",
 "sector": "Healthcare"
 },
 "RELY": {
@@ -2315,6 +2459,12 @@
 "name": "Riskified Ltd. Class A Ordinary Shares",
 "sector": "Technology"
 },
+"RVMD": {
+"fetched": "2026-12-05",
+"industry": "Biotechnology",
+"name": "Revolution Medicines, Inc.",
+"sector": "Healthcare"
+},
 "RVTY": {
 "fetched": "2026-10-19",
 "industry": "Diagnostics & Research",
@@ -2326,6 +2476,18 @@
 "industry": "Trucking",
 "name": "RXO Inc.",
 "sector": "Industrials"
+},
+"RYAN": {
+"fetched": "2026-12-05",
+"industry": "Insurance Brokers",
+"name": "Ryan Specialty Holdings Inc.",
+"sector": "Financial Services"
+},
+"RYTM": {
+"fetched": "2026-12-05",
+"industry": "Biotechnology",
+"name": "Rhythm Pharmaceuticals, Inc.",
+"sector": "Healthcare"
 },
 "RYZ": {
 "fetched": "2026-11-28",
@@ -2379,6 +2541,12 @@
 "fetched": "2026-11-14",
 "industry": "Asset Management",
 "name": "SEI Investments Company",
+"sector": "Financial Services"
+},
+"SEZL": {
+"fetched": "2026-12-05",
+"industry": "Credit Services",
+"name": "Sezzle Inc.",
 "sector": "Financial Services"
 },
 "SG": {
@@ -2489,6 +2657,12 @@
 "name": "Sonnet Biotherapeutics Holdings Inc.",
 "sector": "Healthcare"
 },
+"SONO": {
+"fetched": "2026-12-05",
+"industry": "Consumer Electronics",
+"name": "Sonos Inc.",
+"sector": "Technology"
+},
 "SPNT": {
 "fetched": "2026-10-19",
 "industry": "Insurance - Reinsurance",
@@ -2536,6 +2710,12 @@
 "industry": "Oil & Gas Integrated",
 "name": "Suncor Energy Inc.",
 "sector": "Energy"
+},
+"SWBI": {
+"fetched": "2026-12-05",
+"industry": "Aerospace & Defense",
+"name": "Smith & Wesson Brands, Inc.",
+"sector": "Industrials"
 },
 "SWK": {
 "fetched": "2026-11-07",
@@ -2639,6 +2819,12 @@
 "name": "Tenet Healthcare Corp.",
 "sector": "Healthcare"
 },
+"TIC": {
+"fetched": "2026-12-05",
+"industry": "Specialty Business Services",
+"name": "TIC Solutions, Inc.",
+"sector": "Industrials"
+},
 "TJGC": {
 "fetched": "2026-10-19",
 "industry": "Advertising Agencies",
@@ -2711,6 +2897,12 @@
 "name": "TotalEnergies SE",
 "sector": "Energy"
 },
+"TTEK": {
+"fetched": "2026-12-05",
+"industry": "Engineering & Construction",
+"name": "Tetra Tech Inc.",
+"sector": "Industrials"
+},
 "TXN": {
 "fetched": "2026-10-19",
 "industry": "Semiconductors",
@@ -2753,6 +2945,12 @@
 "name": "Urban Outfitters Inc.",
 "sector": "Consumer Cyclical"
 },
+"URI": {
+"fetched": "2026-12-05",
+"industry": "Rental & Leasing Services",
+"name": "United Rentals Inc.",
+"sector": "Industrials"
+},
 "USFD": {
 "fetched": "2026-10-19",
 "industry": "Food Distribution",
@@ -2794,6 +2992,12 @@
 "industry": "Health Information Services",
 "name": "Veeva Systems Inc.",
 "sector": "Healthcare"
+},
+"VERX": {
+"fetched": "2026-12-05",
+"industry": "Software - Application",
+"name": "Vertex Inc. Class A",
+"sector": "Technology"
 },
 "VET": {
 "fetched": "2026-10-19",
@@ -2951,6 +3155,12 @@
 "name": "WisdomTree, Inc. Common Stock",
 "sector": "Financial Services"
 },
+"WTRG": {
+"fetched": "2026-12-05",
+"industry": "Utilities - Regulated Water",
+"name": "Essential Utilities Inc.",
+"sector": "Utilities"
+},
 "WTW": {
 "fetched": "2026-11-07",
 "industry": "Insurance Brokers",
@@ -2992,6 +3202,12 @@
 "industry": "Software - Infrastructure",
 "name": "Block Inc. Class A Common Stock",
 "sector": "Technology"
+},
+"ZBH": {
+"fetched": "2026-12-05",
+"industry": "Medical Devices",
+"name": "Zimmer Biomet Holdings Inc.",
+"sector": "Healthcare"
 },
 "ZBRA": {
 "fetched": "2026-10-19",
