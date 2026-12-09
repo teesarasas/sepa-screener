@@ -41,3 +41,5 @@ date,symbol,vcp_status,pivot,close,breakout_vol_ratio,stop
 2026-12-04,TTEK,Breakout (weak volume),38.39,38.81,0.581173,36.35
 2026-12-07,MSI,Breakout (weak volume),540.75,554.73,1.23509,517.29
 2026-12-07,AVNT,Breakout (weak volume),44.84,46.11,0.8929,42.96
+2026-12-08,HAS,Breakout (weak volume),114.95,117.08,1.32057,110.71
+2026-12-08,FDS,Breakout (weak volume),329.99,338.01,0.486651,319.06
