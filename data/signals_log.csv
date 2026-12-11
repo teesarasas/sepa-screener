@@ -45,3 +45,5 @@ date,symbol,vcp_status,pivot,close,breakout_vol_ratio,stop
 2026-12-08,FDS,Breakout (weak volume),329.99,338.01,0.486651,319.06
 2026-12-09,HAE,Breakout (weak volume),123.13,125.73,0.763858,117.24
 2026-12-09,ABNB,Breakout,185.76,189.58,1.44154,179.135
+2026-12-10,LIVN,Breakout (weak volume),94.86,97.47,0.318053,90.15
+2026-12-10,RCL,Breakout (weak volume),318.75,326.47,0.740643,304
