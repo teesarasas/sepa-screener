@@ -311,6 +311,12 @@
 "name": "Baxter International Inc.",
 "sector": "Healthcare"
 },
+"BBIO": {
+"fetched": "2026-12-12",
+"industry": "Biotechnology",
+"name": "BridgeBio Pharma Inc.",
+"sector": "Healthcare"
+},
 "BBY": {
 "fetched": "2026-10-19",
 "industry": "Specialty Retail",
@@ -1361,6 +1367,12 @@
 "name": "GitLab Inc. Class A Common Stock",
 "sector": "Technology"
 },
+"H": {
+"fetched": "2026-12-12",
+"industry": "Lodging",
+"name": "Hyatt Hotels Corporation Class A Common Stock",
+"sector": "Consumer Cyclical"
+},
 "HAE": {
 "fetched": "2026-10-19",
 "industry": "Medical Devices",
@@ -1390,6 +1402,12 @@
 "industry": "Leisure",
 "name": "Hasbro, Inc.",
 "sector": "Consumer Cyclical"
+},
+"HAYW": {
+"fetched": "2026-12-12",
+"industry": "Electrical Equipment & Parts",
+"name": "Hayward Holdings, Inc.",
+"sector": "Industrials"
 },
 "HBNC": {
 "fetched": "2026-11-14",
@@ -1510,6 +1528,12 @@
 "industry": "Diagnostics & Research",
 "name": "Illumina Inc.",
 "sector": "Healthcare"
+},
+"IMAX": {
+"fetched": "2026-12-12",
+"industry": "Entertainment",
+"name": "IMAX Corporation",
+"sector": "Communication Services"
 },
 "IMO": {
 "fetched": "2026-10-19",
@@ -1775,6 +1799,12 @@
 "name": "MBX Biosciences, Inc.",
 "sector": "Healthcare"
 },
+"MCK": {
+"fetched": "2026-12-12",
+"industry": "Medical Distribution",
+"name": "McKesson Corporation",
+"sector": "Healthcare"
+},
 "MD": {
 "fetched": "2026-10-19",
 "industry": "Medical Care Facilities",
@@ -1817,6 +1847,12 @@
 "name": "Mohawk Industries Inc.",
 "sector": "Consumer Cyclical"
 },
+"MICC": {
+"fetched": "2026-12-12",
+"industry": "Packaged Foods",
+"name": "The Magnum Ice Cream Company N.V.",
+"sector": "Consumer Defensive"
+},
 "MITK": {
 "fetched": "2026-11-14",
 "industry": "Software - Application",
@@ -1834,6 +1870,12 @@
 "industry": "Conglomerates",
 "name": "3M Company",
 "sector": "Industrials"
+},
+"MMSI": {
+"fetched": "2026-12-12",
+"industry": "Medical Instruments & Supplies",
+"name": "Merit Medical Systems, Inc.",
+"sector": "Healthcare"
 },
 "MNMD": {
 "fetched": "2026-11-07",
@@ -2177,6 +2219,12 @@
 "name": "Pitney Bowes Inc.",
 "sector": "Industrials"
 },
+"PCOR": {
+"fetched": "2026-12-12",
+"industry": "Software - Application",
+"name": "Procore Technologies Inc.",
+"sector": "Technology"
+},
 "PCRX": {
 "fetched": "2026-10-19",
 "industry": "Drug Manufacturers - Specialty & Generic",
@@ -2200,6 +2248,12 @@
 "industry": "Advertising Agencies",
 "name": "Perion Network Ltd.",
 "sector": "Communication Services"
+},
+"PFGC": {
+"fetched": "2026-12-12",
+"industry": "Food Distribution",
+"name": "Performance Food Group Co.",
+"sector": "Consumer Defensive"
 },
 "PGNY": {
 "fetched": "2026-11-07",
@@ -2272,6 +2326,12 @@
 "industry": "Banks - Regional",
 "name": "Primo Water Corporation",
 "sector": "Financial Services"
+},
+"PRVA": {
+"fetched": "2026-12-12",
+"industry": "Health Information Services",
+"name": "Privia Health Group, Inc.",
+"sector": "Healthcare"
 },
 "PSX": {
 "fetched": "2026-10-19",
@@ -2579,6 +2639,12 @@
 "name": "Shoe Station Group Inc.",
 "sector": "Consumer Cyclical"
 },
+"SHOP": {
+"fetched": "2026-12-12",
+"industry": "Software - Application",
+"name": "Shopify Inc.",
+"sector": "Technology"
+},
 "SIBN": {
 "fetched": "2026-11-07",
 "industry": "Medical Devices",
@@ -2843,6 +2909,12 @@
 "name": "Thermo Fisher Scientific Inc.",
 "sector": "Healthcare"
 },
+"TNL": {
+"fetched": "2026-12-12",
+"industry": "Travel Services",
+"name": "Travel + Leisure Co.",
+"sector": "Consumer Cyclical"
+},
 "TPC": {
 "fetched": "2026-11-21",
 "industry": "Engineering & Construction",
@@ -2914,6 +2986,12 @@
 "industry": "Utilities - Regulated Electric",
 "name": "TXNM Energy, Inc.",
 "sector": "Utilities"
+},
+"TYL": {
+"fetched": "2026-12-12",
+"industry": "Software - Application",
+"name": "Tyler Technologies Inc.",
+"sector": "Technology"
 },
 "U": {
 "fetched": "2026-11-14",
@@ -3040,6 +3118,12 @@
 "industry": "Financial Conglomerates",
 "name": "Voya Financial Inc.",
 "sector": "Financial Services"
+},
+"VRDN": {
+"fetched": "2026-12-12",
+"industry": "Biotechnology",
+"name": "Viridian Therapeutics Inc.",
+"sector": "Healthcare"
 },
 "VREX": {
 "fetched": "2026-10-19",

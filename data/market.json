@@ -164,30 +164,29 @@
   }
  ],
  "breadth": {
-  "liquid": 1608,
-  "tt_pass": 294,
-  "pct_above_200": 0.5118159203980099,
-  "pct_above_50": 0.5385572139303483,
-  "vcp_setups": 28,
+  "liquid": 1585,
+  "tt_pass": 239,
+  "pct_above_200": 0.4334384858044164,
+  "pct_above_50": 0.3747634069400631,
+  "vcp_setups": 11,
   "tt_pass_by_sector": {
-   "Health Care": 93,
-   "Technology": 65,
-   "Consumer Discretionary": 33,
-   "Industrials": 33,
-   "Financials": 22,
-   "Communication Services": 18,
-   "Consumer Staples": 14,
-   "Materials": 7,
-   "Energy": 6,
-   "Utilities": 3
+   "Health Care": 82,
+   "Technology": 57,
+   "Consumer Discretionary": 27,
+   "Industrials": 22,
+   "Communication Services": 19,
+   "Consumer Staples": 13,
+   "Financials": 12,
+   "Energy": 3,
+   "Utilities": 3,
+   "Materials": 1
   }
  },
  "correction": {
   "since": "2026-10-06",
   "spy_depth": 0.12137611627133393
  },
- "as_of": "2026-12-04",
- "weekly_scan_at": "2026-12-05 10:47 UTC",
- "daily_check_at": "2026-12-12 11:54 UTC",
- "daily_as_of": "2026-12-11"
+ "as_of": "2026-12-11",
+ "weekly_scan_at": "2026-12-12 16:59 UTC",
+ "daily_check_at": null
 }

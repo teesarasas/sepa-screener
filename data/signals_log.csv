@@ -50,3 +50,6 @@ date,symbol,vcp_status,pivot,close,breakout_vol_ratio,stop
 2026-12-11,VRNS,Breakout,48.57,49.57,22.0946,45.65
 2026-12-11,TRGP,Breakout,287.85,290.82,2.8732,275.98
 2026-12-11,ABNB,Breakout,185.76,189.61,1.44154,179.135
+2026-12-11,DCTH,Breakout,20.55,20.7,2.34223,19.38
+2026-12-11,RELY,Breakout,25.3,25.34,1.6768,23.384
+2026-12-11,WMG,Breakout (weak volume),33.35,33.71,0.647353,31.77
