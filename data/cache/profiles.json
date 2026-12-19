@@ -83,6 +83,12 @@
 "name": "Arthur J. Gallagher & Co.",
 "sector": "Financial Services"
 },
+"ALKS": {
+"fetched": "2026-12-19",
+"industry": "Drug Manufacturers - Specialty & Generic",
+"name": "Alkermes plc",
+"sector": "Healthcare"
+},
 "ALL": {
 "fetched": "2026-11-07",
 "industry": "Insurance - Property & Casualty",
@@ -221,6 +227,12 @@
 "name": "Ascendis Pharma A/S",
 "sector": "Healthcare"
 },
+"ATEN": {
+"fetched": "2026-12-19",
+"industry": "Software - Infrastructure",
+"name": "A10 Networks, Inc.",
+"sector": "Technology"
+},
 "ATKR": {
 "fetched": "2026-10-19",
 "industry": "Electrical Equipment & Parts",
@@ -315,6 +327,12 @@
 "fetched": "2026-12-12",
 "industry": "Biotechnology",
 "name": "BridgeBio Pharma Inc.",
+"sector": "Healthcare"
+},
+"BBNX": {
+"fetched": "2026-12-19",
+"industry": "Medical Devices",
+"name": "Beta Bionics Inc.",
 "sector": "Healthcare"
 },
 "BBY": {
@@ -593,6 +611,12 @@
 "name": "Choice Hotels International, Inc.",
 "sector": "Consumer Cyclical"
 },
+"CHKP": {
+"fetched": "2026-12-19",
+"industry": "Software - Infrastructure",
+"name": "Check Point Software Technologies Ltd.",
+"sector": "Technology"
+},
 "CHRD": {
 "fetched": "2026-10-19",
 "industry": "Oil & Gas E&P",
@@ -731,6 +755,12 @@
 "name": "Crocs, Inc.",
 "sector": "Consumer Cyclical"
 },
+"CRTO": {
+"fetched": "2026-12-19",
+"industry": "Advertising Agencies",
+"name": "Criteo S.A.",
+"sector": "Communication Services"
+},
 "CRWD": {
 "fetched": "2026-12-05",
 "industry": "Software - Infrastructure",
@@ -837,6 +867,12 @@
 "fetched": "2026-11-07",
 "industry": "Diagnostics & Research",
 "name": "Quest Diagnostics Incorporated",
+"sector": "Healthcare"
+},
+"DHR": {
+"fetched": "2026-12-19",
+"industry": "Diagnostics & Research",
+"name": "Danaher Corp.",
 "sector": "Healthcare"
 },
 "DHT": {
@@ -1271,6 +1307,12 @@
 "name": "The GEO Group, Inc.",
 "sector": "Industrials"
 },
+"GH": {
+"fetched": "2026-12-19",
+"industry": "Diagnostics & Research",
+"name": "Guardant Health, Inc.",
+"sector": "Healthcare"
+},
 "GILD": {
 "fetched": "2026-11-28",
 "industry": "Drug Manufacturers - General",
@@ -1511,6 +1553,12 @@
 "name": "ICON plc",
 "sector": "Healthcare"
 },
+"IDXX": {
+"fetched": "2026-12-19",
+"industry": "Diagnostics & Research",
+"name": "IDEXX Laboratories, Inc.",
+"sector": "Healthcare"
+},
 "IEX": {
 "fetched": "2026-10-19",
 "industry": "Specialty Industrial Machinery",
@@ -1739,6 +1787,12 @@
 "name": "Lantheus Holdings Inc.",
 "sector": "Healthcare"
 },
+"LOAR": {
+"fetched": "2026-12-19",
+"industry": "Aerospace & Defense",
+"name": "Loar Holdings Inc.",
+"sector": "Industrials"
+},
 "LPG": {
 "fetched": "2026-10-19",
 "industry": "Oil & Gas Midstream",
@@ -1768,6 +1822,12 @@
 "industry": "Credit Services",
 "name": "Mastercard Inc. Class A Common Stock",
 "sector": "Financial Services"
+},
+"MANE": {
+"fetched": "2026-12-19",
+"industry": "Biotechnology",
+"name": "Veradermics, Incorporated",
+"sector": "Healthcare"
 },
 "MANH": {
 "fetched": "2026-10-19",
@@ -2273,6 +2333,12 @@
 "name": "Pulse Biosciences Inc",
 "sector": "Healthcare"
 },
+"PLTR": {
+"fetched": "2026-12-19",
+"industry": "Software - Infrastructure",
+"name": "Palantir Technologies Inc. Class A Common Stock",
+"sector": "Technology"
+},
 "PM": {
 "fetched": "2026-10-19",
 "industry": "Tobacco",
@@ -2429,6 +2495,12 @@
 "name": "Royal Caribbean Cruises Ltd.",
 "sector": "Consumer Cyclical"
 },
+"REAL": {
+"fetched": "2026-12-19",
+"industry": "Luxury Goods",
+"name": "The RealReal Inc.",
+"sector": "Consumer Cyclical"
+},
 "REGN": {
 "fetched": "2026-12-05",
 "industry": "Biotechnology",
@@ -2445,6 +2517,12 @@
 "fetched": "2026-11-07",
 "industry": "Biotechnology",
 "name": "Replimune Group, Inc.",
+"sector": "Healthcare"
+},
+"RGEN": {
+"fetched": "2026-12-19",
+"industry": "Medical Instruments & Supplies",
+"name": "Repligen Corporation",
 "sector": "Healthcare"
 },
 "RHI": {
@@ -2801,11 +2879,23 @@
 "name": "SunCoke Energy Inc.",
 "sector": "Basic Materials"
 },
+"SYNA": {
+"fetched": "2026-12-19",
+"industry": "Semiconductors",
+"name": "Synaptics Incorporated",
+"sector": "Technology"
+},
 "SYRE": {
 "fetched": "2026-11-07",
 "industry": "Biotechnology",
 "name": "Spyre Therapeutics, Inc.",
 "sector": "Healthcare"
+},
+"TAC": {
+"fetched": "2026-12-19",
+"industry": "Utilities - Independent Power Producers",
+"name": "TransAlta Corporation",
+"sector": "Utilities"
 },
 "TALO": {
 "fetched": "2026-10-19",
@@ -2902,6 +2992,12 @@
 "industry": "Oil & Gas Midstream",
 "name": "Teekay Corporation Ltd. Common Stock",
 "sector": "Energy"
+},
+"TLN": {
+"fetched": "2026-12-19",
+"industry": "Utilities - Independent Power Producers",
+"name": "Talen Energy Corporation",
+"sector": "Utilities"
 },
 "TMO": {
 "fetched": "2026-11-07",
@@ -3010,6 +3106,12 @@
 "industry": "Banks - Regional",
 "name": "United Community Banks, Inc.",
 "sector": "Financial Services"
+},
+"UNFI": {
+"fetched": "2026-12-19",
+"industry": "Food Distribution",
+"name": "United Natural Foods Inc.",
+"sector": "Consumer Defensive"
 },
 "UPBD": {
 "fetched": "2026-11-28",
@@ -3167,6 +3269,12 @@
 "name": "Viatris Inc.",
 "sector": "Healthcare"
 },
+"VVV": {
+"fetched": "2026-12-19",
+"industry": "Auto & Truck Dealerships",
+"name": "Valvoline Inc.",
+"sector": "Consumer Cyclical"
+},
 "W": {
 "fetched": "2026-11-07",
 "industry": "Internet Retail",
@@ -3183,6 +3291,12 @@
 "fetched": "2026-10-19",
 "industry": "Diagnostics & Research",
 "name": "Waters Corporation",
+"sector": "Healthcare"
+},
+"WAY": {
+"fetched": "2026-12-19",
+"industry": "Health Information Services",
+"name": "Waystar Holding Corp.",
 "sector": "Healthcare"
 },
 "WDAY": {
