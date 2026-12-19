@@ -54,3 +54,4 @@ date,symbol,vcp_status,pivot,close,breakout_vol_ratio,stop
 2026-12-11,RELY,Breakout,25.3,25.34,1.6768,23.384
 2026-12-11,WMG,Breakout (weak volume),33.35,33.71,0.647353,31.77
 2026-12-15,DCTH,Breakout,20.55,20.96,2.34223,19.38
+2026-12-18,DCTH,Breakout,20.55,20.885,2.34223,19.38
