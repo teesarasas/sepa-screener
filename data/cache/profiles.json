@@ -143,6 +143,12 @@
 "name": "Amneal Pharmaceuticals, Inc.",
 "sector": "Healthcare"
 },
+"AMZN": {
+"fetched": "2026-12-26",
+"industry": "Internet Retail",
+"name": "Amazon.com, Inc.",
+"sector": "Consumer Cyclical"
+},
 "ANET": {
 "fetched": "2026-11-14",
 "industry": "Computer Hardware",
@@ -431,6 +437,12 @@
 "name": "Box Inc. Class A Common Stock",
 "sector": "Technology"
 },
+"BR": {
+"fetched": "2026-12-26",
+"industry": "Information Technology Services",
+"name": "Broadridge Financial Solutions, Inc.",
+"sector": "Technology"
+},
 "BRKR": {
 "fetched": "2026-11-07",
 "industry": "Medical Devices",
@@ -635,6 +647,12 @@
 "name": "Columbia Financial Inc.",
 "sector": "Financial Services"
 },
+"CLF": {
+"fetched": "2026-12-26",
+"industry": "Steel",
+"name": "Cleveland-Cliffs Inc.",
+"sector": "Basic Materials"
+},
 "CLMT": {
 "fetched": "2026-10-19",
 "industry": "Specialty Chemicals",
@@ -706,6 +724,12 @@
 "industry": "Conglomerates",
 "name": "Compass Diversified Holdings",
 "sector": "Industrials"
+},
+"COKE": {
+"fetched": "2026-12-26",
+"industry": "Beverages - Non-Alcoholic",
+"name": "Coca-Cola Consolidated, Inc.",
+"sector": "Consumer Defensive"
 },
 "COLM": {
 "fetched": "2026-11-21",
@@ -1223,6 +1247,18 @@
 "name": "Flywire Corp Voting Common Stock",
 "sector": "Technology"
 },
+"FOX": {
+"fetched": "2026-12-26",
+"industry": "Entertainment",
+"name": "Fox Corporation",
+"sector": "Communication Services"
+},
+"FOXA": {
+"fetched": "2026-12-26",
+"industry": "Entertainment",
+"name": "Fox Corporation",
+"sector": "Communication Services"
+},
 "FRO": {
 "fetched": "2026-10-19",
 "industry": "Oil & Gas Midstream",
@@ -1270,6 +1306,12 @@
 "industry": "Entertainment",
 "name": "Liberty Media Corporation Series C Liberty Formula One Common Stock",
 "sector": "Communication Services"
+},
+"G": {
+"fetched": "2026-12-26",
+"industry": "Information Technology Services",
+"name": "Genpact Limited",
+"sector": "Technology"
 },
 "GAP": {
 "fetched": "2026-11-14",
@@ -1510,6 +1552,12 @@
 "industry": "Computer Hardware",
 "name": "HP Inc.",
 "sector": "Technology"
+},
+"HQY": {
+"fetched": "2026-12-26",
+"industry": "Health Information Services",
+"name": "HealthEquity, Inc.",
+"sector": "Healthcare"
 },
 "HRB": {
 "fetched": "2026-10-19",
@@ -1763,6 +1811,12 @@
 "name": "Lindblad Expeditions Holdings, Inc.",
 "sector": "Consumer Cyclical"
 },
+"LION": {
+"fetched": "2026-12-26",
+"industry": "",
+"name": "Lionsgate Studios Corp.",
+"sector": ""
+},
 "LIVN": {
 "fetched": "2026-11-07",
 "industry": "Medical Devices",
@@ -1989,6 +2043,12 @@
 "fetched": "2026-11-07",
 "industry": "Insurance Brokers",
 "name": "Marsh & McLennan Companies, Inc.",
+"sector": "Financial Services"
+},
+"MSCI": {
+"fetched": "2026-12-26",
+"industry": "Financial Data & Stock Exchanges",
+"name": "MSCI Inc.",
 "sector": "Financial Services"
 },
 "MSFT": {
@@ -2368,6 +2428,12 @@
 "industry": "Software - Application",
 "name": "Porch Group, Inc.",
 "sector": "Technology"
+},
+"PRG": {
+"fetched": "2026-12-26",
+"industry": "Rental & Leasing Services",
+"name": "PROG Holdings, Inc.",
+"sector": "Industrials"
 },
 "PRGO": {
 "fetched": "2026-11-07",
@@ -2783,6 +2849,12 @@
 "name": "SharkNinja, Inc.",
 "sector": "Consumer Cyclical"
 },
+"SNOW": {
+"fetched": "2026-12-26",
+"industry": "Software - Application",
+"name": "Snowflake Inc.",
+"sector": "Technology"
+},
 "SOI": {
 "fetched": "2026-11-07",
 "industry": "Oil & Gas Equipment & Services",
@@ -2993,6 +3065,12 @@
 "name": "Teekay Corporation Ltd. Common Stock",
 "sector": "Energy"
 },
+"TKO": {
+"fetched": "2026-12-26",
+"industry": "Entertainment",
+"name": "TKO Group Holdings, Inc.",
+"sector": "Communication Services"
+},
 "TLN": {
 "fetched": "2026-12-19",
 "industry": "Utilities - Independent Power Producers",
@@ -3191,6 +3269,12 @@
 "name": "Via Transportation Inc. Class A Common Stock",
 "sector": "Technology"
 },
+"VIK": {
+"fetched": "2026-12-26",
+"industry": "Travel Services",
+"name": "Viking Holdings Ltd",
+"sector": "Consumer Cyclical"
+},
 "VIRT": {
 "fetched": "2026-11-14",
 "industry": "Capital Markets",
@@ -3238,6 +3322,12 @@
 "industry": "Software - Infrastructure",
 "name": "Varonis Systems, Inc.",
 "sector": "Technology"
+},
+"VRSK": {
+"fetched": "2026-12-26",
+"industry": "Consulting Services",
+"name": "Verisk Analytics, Inc.",
+"sector": "Industrials"
 },
 "VRSN": {
 "fetched": "2026-11-07",

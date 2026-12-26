@@ -56,3 +56,6 @@ date,symbol,vcp_status,pivot,close,breakout_vol_ratio,stop
 2026-12-15,DCTH,Breakout,20.55,20.96,2.34223,19.38
 2026-12-18,DCTH,Breakout,20.55,20.885,2.34223,19.38
 2026-12-18,DLTR,Breakout,150.67,151.14,2.07668,140.53
+2026-12-24,OKTA,Breakout (weak volume),230.37,230.47,0.446626,218.34
+2026-12-24,ANF,Breakout (weak volume),184.94,186.39,1.07412,177.08
+2026-12-24,TAC,Breakout,15.13,15.59,2.85733,14.65
