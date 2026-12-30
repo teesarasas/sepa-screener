@@ -5,5 +5,6 @@
  "wl:VRNS:2026-10-14:Breakout": true,
  "wl:TRGP:2026-11-25:Breakout": true,
  "t1:below50:2026-12-15": true,
- "wl:DCTH:2026-12-09:Breakout": true
+ "wl:DCTH:2026-12-09:Breakout": true,
+ "t5:stop:19.3800": true
 }
