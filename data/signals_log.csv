@@ -62,3 +62,4 @@ date,symbol,vcp_status,pivot,close,breakout_vol_ratio,stop
 2026-12-28,DLTR,Breakout (weak volume),152.04,153.58,1.11134,144.88
 2026-12-29,VIA,Breakout (weak volume),42.91,43,0.666727,41
 2026-12-29,ANF,Breakout (weak volume),184.94,189.46,1.07412,177.08
+2026-12-31,ANF,Breakout (weak volume),184.94,185.2,1.07412,177.08
