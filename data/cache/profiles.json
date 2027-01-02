@@ -317,6 +317,12 @@
 "name": "Azenta, Inc.",
 "sector": "Healthcare"
 },
+"BAH": {
+"fetched": "2027-01-02",
+"industry": "Consulting Services",
+"name": "Booz Allen Hamilton Holding Corporation",
+"sector": "Industrials"
+},
 "BATRK": {
 "fetched": "2026-11-28",
 "industry": "Entertainment",
@@ -328,6 +334,12 @@
 "industry": "Medical Instruments & Supplies",
 "name": "Baxter International Inc.",
 "sector": "Healthcare"
+},
+"BB": {
+"fetched": "2027-01-02",
+"industry": "Software - Infrastructure",
+"name": "BlackBerry Limited",
+"sector": "Technology"
 },
 "BBIO": {
 "fetched": "2026-12-12",
@@ -346,6 +358,12 @@
 "industry": "Specialty Retail",
 "name": "Best Buy Co., Inc.",
 "sector": "Consumer Cyclical"
+},
+"BCO": {
+"fetched": "2027-01-02",
+"industry": "Security & Protection Services",
+"name": "The Brink's Company",
+"sector": "Industrials"
 },
 "BDX": {
 "fetched": "2026-11-07",
@@ -478,6 +496,12 @@
 "industry": "Insurance Brokers",
 "name": "The Baldwin Insurance Group, Inc. Class A Common Stock",
 "sector": "Financial Services"
+},
+"BWLP": {
+"fetched": "2027-01-02",
+"industry": "Oil & Gas Midstream",
+"name": "BW LPG Limited",
+"sector": "Energy"
 },
 "BZH": {
 "fetched": "2026-10-19",
@@ -629,6 +653,12 @@
 "name": "Check Point Software Technologies Ltd.",
 "sector": "Technology"
 },
+"CHPT": {
+"fetched": "2027-01-02",
+"industry": "Specialty Retail",
+"name": "ChargePoint Holdings, Inc.",
+"sector": "Consumer Cyclical"
+},
 "CHRD": {
 "fetched": "2026-10-19",
 "industry": "Oil & Gas E&P",
@@ -760,6 +790,12 @@
 "industry": "Asset Management",
 "name": "Corebridge Financial Inc.",
 "sector": "Financial Services"
+},
+"CRCT": {
+"fetched": "2027-01-02",
+"industry": "Computer Hardware",
+"name": "Cricut, Inc.",
+"sector": "Technology"
 },
 "CRGY": {
 "fetched": "2026-10-19",
@@ -1145,6 +1181,12 @@
 "name": "Exponent Inc.",
 "sector": "Industrials"
 },
+"EXTR": {
+"fetched": "2027-01-02",
+"industry": "Communication Equipment",
+"name": "Extreme Networks, Inc.",
+"sector": "Technology"
+},
 "EZPW": {
 "fetched": "2026-10-19",
 "industry": "Credit Services",
@@ -1210,6 +1252,12 @@
 "industry": "Apparel Manufacturing",
 "name": "FIGS Inc. Class A Common Stock",
 "sector": "Consumer Cyclical"
+},
+"FIHL": {
+"fetched": "2027-01-02",
+"industry": "Insurance - Diversified",
+"name": "Fidelis Insurance Holdings Limited",
+"sector": "Financial Services"
 },
 "FISV": {
 "fetched": "2026-11-28",
@@ -1306,6 +1354,12 @@
 "industry": "Entertainment",
 "name": "Liberty Media Corporation Series C Liberty Formula One Common Stock",
 "sector": "Communication Services"
+},
+"FWRG": {
+"fetched": "2027-01-02",
+"industry": "Restaurants",
+"name": "First Watch Restaurant Group, Inc.",
+"sector": "Consumer Cyclical"
 },
 "G": {
 "fetched": "2026-12-26",
@@ -1431,6 +1485,12 @@
 "fetched": "2026-11-07",
 "industry": "Scientific & Technical Instruments",
 "name": "Garmin Ltd.",
+"sector": "Technology"
+},
+"GRND": {
+"fetched": "2027-01-02",
+"industry": "Software - Application",
+"name": "Grindr Inc.",
 "sector": "Technology"
 },
 "GSAT": {
@@ -1805,6 +1865,12 @@
 "name": "Ethos Technologies Inc. Class A Common Stock",
 "sector": "Financial Services"
 },
+"LILAK": {
+"fetched": "2027-01-02",
+"industry": "Telecom Services",
+"name": "Liberty Latin America Ltd.",
+"sector": "Communication Services"
+},
 "LIND": {
 "fetched": "2026-10-19",
 "industry": "Travel Services",
@@ -1852,6 +1918,18 @@
 "industry": "Oil & Gas Midstream",
 "name": "Dorian LPG Ltd.",
 "sector": "Energy"
+},
+"LPTX": {
+"fetched": "2027-01-02",
+"industry": "Asset Management",
+"name": "Cypherpunk Technologies Inc.",
+"sector": "Financial Services"
+},
+"LSCC": {
+"fetched": "2027-01-02",
+"industry": "Semiconductors",
+"name": "Lattice Semiconductor Corporation",
+"sector": "Technology"
 },
 "LTH": {
 "fetched": "2026-11-07",
@@ -2123,6 +2201,12 @@
 "name": "NIQ Global Intelligence plc",
 "sector": "Technology"
 },
+"NSIT": {
+"fetched": "2027-01-02",
+"industry": "Electronics & Computer Distribution",
+"name": "Insight Enterprises, Inc.",
+"sector": "Technology"
+},
 "NTAP": {
 "fetched": "2026-10-19",
 "industry": "Software - Infrastructure",
@@ -2387,6 +2471,12 @@
 "name": "Pharvaris N.V. Ordinary Shares",
 "sector": "Healthcare"
 },
+"PLGO": {
+"fetched": "2027-01-02",
+"industry": "Insurance - Diversified",
+"name": "Pelagos Insurance Capital Limited",
+"sector": "Financial Services"
+},
 "PLSE": {
 "fetched": "2026-11-07",
 "industry": "Medical Instruments & Supplies",
@@ -2560,6 +2650,12 @@
 "industry": "Travel Services",
 "name": "Royal Caribbean Cruises Ltd.",
 "sector": "Consumer Cyclical"
+},
+"RDWR": {
+"fetched": "2027-01-02",
+"industry": "Software - Infrastructure",
+"name": "Radware Ltd.",
+"sector": "Technology"
 },
 "REAL": {
 "fetched": "2026-12-19",
@@ -2759,6 +2855,12 @@
 "name": "Sweetgreen Inc. Class A Common Stock",
 "sector": "Consumer Cyclical"
 },
+"SGHT": {
+"fetched": "2027-01-02",
+"industry": "Medical Devices",
+"name": "Sight Sciences, Inc.",
+"sector": "Healthcare"
+},
 "SGI": {
 "fetched": "2026-11-07",
 "industry": "Furnishings, Fixtures & Appliances",
@@ -2921,6 +3023,12 @@
 "name": "Steel Dynamics, Inc.",
 "sector": "Basic Materials"
 },
+"STNG": {
+"fetched": "2027-01-02",
+"industry": "Oil & Gas Midstream",
+"name": "Scorpio Tankers Inc.",
+"sector": "Energy"
+},
 "SU": {
 "fetched": "2026-10-19",
 "industry": "Oil & Gas Integrated",
@@ -3029,6 +3137,12 @@
 "name": "Teleflex Incorporated",
 "sector": "Healthcare"
 },
+"TGLS": {
+"fetched": "2027-01-02",
+"industry": "Building Materials",
+"name": "Tecnoglass Holdings Inc.",
+"sector": "Basic Materials"
+},
 "TGT": {
 "fetched": "2026-11-07",
 "industry": "Discount Stores",
@@ -3076,6 +3190,12 @@
 "industry": "Utilities - Independent Power Producers",
 "name": "Talen Energy Corporation",
 "sector": "Utilities"
+},
+"TLS": {
+"fetched": "2027-01-02",
+"industry": "Software - Infrastructure",
+"name": "Telos Corporation",
+"sector": "Technology"
 },
 "TMO": {
 "fetched": "2026-11-07",
@@ -3293,6 +3413,12 @@
 "name": "Veralto Corporation",
 "sector": "Industrials"
 },
+"VNT": {
+"fetched": "2027-01-02",
+"industry": "Scientific & Technical Instruments",
+"name": "Vontier Corporation",
+"sector": "Technology"
+},
 "VOR": {
 "fetched": "2026-11-28",
 "industry": "Biotechnology",
@@ -3394,6 +3520,12 @@
 "industry": "Software - Application",
 "name": "Workday Inc Class A Common Stock",
 "sector": "Technology"
+},
+"WEN": {
+"fetched": "2027-01-02",
+"industry": "Restaurants",
+"name": "The Wendy\u2019s Company",
+"sector": "Consumer Cyclical"
 },
 "WETF": {
 "fetched": "2026-11-21",
